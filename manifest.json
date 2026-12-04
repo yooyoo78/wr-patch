@@ -1,14 +1,20 @@
 {
   "schema": 2,
-  "packVersion": 7,
-  "dataVersion": "2026.12.04",
-  "source": "Core: Drakewise (official Riot patch notes for patch numbers). Extras: WrTrueMeta (community data).",
+  "packVersion": 8,
+  "dataVersion": "2026.12.04b",
+  "source": "Core: Drakewise (official Riot patch notes and champion pages). Extras: WrTrueMeta (community data). Pack icons: Riot Wild Rift champion pages.",
   "files": {
     "builds": { "path": "builds.json", "sha256": "bd500db7f4aa30307db96404a8590ccdd7c7091a43da6e96ec7dfc7a153253d4" },
     "champion_details": { "path": "champion_details.json", "sha256": "8e9dd7761e5b8aaa0edcb8625c9f4595b778fe4bf5a679d863bf9bb5bfb1beb1" },
-    "champions": { "path": "champions.json", "sha256": "54c7c82066698d8fca610ead537f83a40fb7c1e2ace89ab5f4291b0589bd244b" },
+    "champions": { "path": "champions.json", "sha256": "04cbe7b294078ad248a42437f144be89d3f23930ff849abc386eac0689a57c3c" },
     "counters": { "path": "counters.json", "sha256": "6261e5191126c0eb78e5ece9316e5eb7ad616dccd529c99798eeb3ece04b4a8e" },
     "draft": { "path": "draft.json", "sha256": "5f00a61450c6cfeb7b8b9ff91746cae653d2063f64bbbcfba183c8e7393a9b73" },
+    "icon:abilities/reksai_e": { "path": "icons/abilities/reksai_e.webp", "sha256": "11f62453380ed15f12de14a3fbacf1441afef16097667fb4625281b0e1051573" },
+    "icon:abilities/reksai_passive": { "path": "icons/abilities/reksai_passive.webp", "sha256": "802490885b06a2d1144fd99d2b2eac0d11cebe04064f7d68ad9b86a0f2d8c537" },
+    "icon:abilities/reksai_q": { "path": "icons/abilities/reksai_q.webp", "sha256": "67268981460ad039e6877daa7be65d68c7d379714e29ce413d1b03bc45019d0a" },
+    "icon:abilities/reksai_r": { "path": "icons/abilities/reksai_r.webp", "sha256": "c6ec680fd0c8dedf0899cfd445d4fc87d9bfd155341c82a3f1806481e4acc90b" },
+    "icon:abilities/reksai_w": { "path": "icons/abilities/reksai_w.webp", "sha256": "7ee09cd61c034459bd0a195288025163d897dca6dd0f65f386b48d8740d86ca4" },
+    "icon:champions/reksai": { "path": "icons/champions/reksai.webp", "sha256": "55966e06634ee6e761764719cab63202d15ef2f65713c8a98ae3178bff739505" },
     "items": { "path": "items.json", "sha256": "7377a14000facb6def9a57585296c66af425c71b32834a87bd064d298262fd25" },
     "meta": { "path": "meta.json", "sha256": "96a26c6e6460e4d6c3d7b0f4f97abb920612346ff831589adb7e2652e7ee913e" },
     "movers": { "path": "movers.json", "sha256": "55b5b75d1cb6c2af5c726a1d130044e081299185a9f1f641a274eaf1c9bdf980" },
@@ -16,5 +22,5 @@
     "runes": { "path": "runes.json", "sha256": "61901d6430c31417112d82e2a4fcee48274273d20a28728a97d6888181e300c3" },
     "spells": { "path": "spells.json", "sha256": "5ebd54b8c3271a4f65171647943382451556bb0ab75251d32960ee35887b84c0" }
   },
-  "signature": "MEUCIFwT9My8vYFQXxVMcUuGTLPD2wCN2TQY+uyY/EFjdDGGAiEAwQQGCRlHrazOWMURHwN6zRpG0vOk5QiRZ0RkGnb5mtU="
+  "signature": "MEUCIQDxWACjoc92Sp9L9C9r2PpIP9jbOu+dY4haW9YUeh8kxwIgaZQ9aDKOC3hOKaW9MSNe9EPlilpNbdzH4D5Wi1Rh22U="
 }
