@@ -1,11 +1,20 @@
 {
-  "schema": 1,
-  "packVersion": 6,
-  "dataVersion": "2026.11.28f",
+  "schema": 2,
+  "packVersion": 7,
+  "dataVersion": "2026.12.04",
+  "source": "Core: Drakewise (official Riot patch notes for patch numbers). Extras: WrTrueMeta (community data).",
   "files": {
-    "champions": { "path": "champions.json", "sha256": "fc3166f19bcbf1429f2f2937c2deae93cbcc2c01513b7fb0fa8970ee678c2843" },
+    "builds": { "path": "builds.json", "sha256": "bd500db7f4aa30307db96404a8590ccdd7c7091a43da6e96ec7dfc7a153253d4" },
+    "champion_details": { "path": "champion_details.json", "sha256": "8e9dd7761e5b8aaa0edcb8625c9f4595b778fe4bf5a679d863bf9bb5bfb1beb1" },
+    "champions": { "path": "champions.json", "sha256": "54c7c82066698d8fca610ead537f83a40fb7c1e2ace89ab5f4291b0589bd244b" },
+    "counters": { "path": "counters.json", "sha256": "6261e5191126c0eb78e5ece9316e5eb7ad616dccd529c99798eeb3ece04b4a8e" },
+    "draft": { "path": "draft.json", "sha256": "5f00a61450c6cfeb7b8b9ff91746cae653d2063f64bbbcfba183c8e7393a9b73" },
+    "items": { "path": "items.json", "sha256": "7377a14000facb6def9a57585296c66af425c71b32834a87bd064d298262fd25" },
+    "meta": { "path": "meta.json", "sha256": "96a26c6e6460e4d6c3d7b0f4f97abb920612346ff831589adb7e2652e7ee913e" },
+    "movers": { "path": "movers.json", "sha256": "55b5b75d1cb6c2af5c726a1d130044e081299185a9f1f641a274eaf1c9bdf980" },
     "patches": { "path": "patches.json", "sha256": "45c3876e243f490f6bdefb957bda82e8524bab7bf8a3b348b508b46803740671" },
-    "items": { "path": "items.json", "sha256": "7377a14000facb6def9a57585296c66af425c71b32834a87bd064d298262fd25" }
+    "runes": { "path": "runes.json", "sha256": "61901d6430c31417112d82e2a4fcee48274273d20a28728a97d6888181e300c3" },
+    "spells": { "path": "spells.json", "sha256": "5ebd54b8c3271a4f65171647943382451556bb0ab75251d32960ee35887b84c0" }
   },
-  "signature": "MEYCIQCFI7faA/P9CNii4oSiZ2IzPZFsfW3o3gJy/P6z4hEx7AIhALolZrrgJKia30URKxfRaSdoL9/GnSO4LjqGyFlXnw7z"
+  "signature": "MEUCIFwT9My8vYFQXxVMcUuGTLPD2wCN2TQY+uyY/EFjdDGGAiEAwQQGCRlHrazOWMURHwN6zRpG0vOk5QiRZ0RkGnb5mtU="
 }
