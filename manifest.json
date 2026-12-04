@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packVersion": 6,
+  "dataVersion": "2026.11.28f",
+  "files": {
+    "champions": { "path": "champions.json", "sha256": "fc3166f19bcbf1429f2f2937c2deae93cbcc2c01513b7fb0fa8970ee678c2843" },
+    "patches": { "path": "patches.json", "sha256": "45c3876e243f490f6bdefb957bda82e8524bab7bf8a3b348b508b46803740671" },
+    "items": { "path": "items.json", "sha256": "7377a14000facb6def9a57585296c66af425c71b32834a87bd064d298262fd25" }
+  },
+  "signature": "MEYCIQCFI7faA/P9CNii4oSiZ2IzPZFsfW3o3gJy/P6z4hEx7AIhALolZrrgJKia30URKxfRaSdoL9/GnSO4LjqGyFlXnw7z"
+}
