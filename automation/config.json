@@ -19,7 +19,7 @@
     "riotOverrides": "_src/Drakewise/tools/overrides/riot_official.json (canonical; tools/overrides/riot_official.json is a fallback copy)"
   },
   "schedules": {
-    "dailyStats": { "cron": "0 19 * * *", "timezone": "UTC", "local": "daily 02:00 Asia/Bangkok" },
+    "dailyStats": { "cron": "0 7 * * *", "timezone": "UTC", "local": "daily 14:00 Asia/Bangkok" },
     "patchWatch": { "cron": "0 1 * * 3,4", "timezone": "UTC", "local": "Wed + Thu 08:00 Asia/Bangkok" }
   },
   "currentPacks": {

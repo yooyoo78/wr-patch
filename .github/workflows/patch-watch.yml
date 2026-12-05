@@ -1,0 +1,80 @@
+name: Patch Watch
+
+on:
+  schedule:
+    - cron: "0 1 * * 3,4" # Wed + Thu 08:00 Asia/Bangkok
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout wr-patch
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check Riot official patch notes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +e
+          OUT=$(python3 tools/check_riot_patch.py)
+          RC=$?
+          set -e
+
+          if [ "$RC" -eq 2 ]; then
+            echo "::warning::Riot patch page could not be read: $OUT"
+            exit 0
+          elif [ "$RC" -ne 0 ]; then
+            echo "check_riot_patch.py failed with exit code $RC: $OUT" >&2
+            exit "$RC"
+          fi
+
+          export PATCH_JSON="$OUT"
+          IS_NEW=$(python3 -c 'import json,os; print("true" if json.loads(os.environ["PATCH_JSON"]).get("new") else "false")')
+          PATCH=$(python3 -c 'import json,os; print(json.loads(os.environ["PATCH_JSON"]).get("patch",""))')
+          KNOWN=$(python3 -c 'import json,os; print(json.loads(os.environ["PATCH_JSON"]).get("known",""))')
+
+          if [ "$IS_NEW" != "true" ]; then
+            echo "No new Wild Rift patch (latest on Riot: ${PATCH:-unknown}, known: ${KNOWN:-unknown})."
+            exit 0
+          fi
+
+          TITLE="New Wild Rift patch $PATCH detected"
+          EXISTING=$(gh issue list --state open --limit 100 --json title | python3 -c 'import json,sys; t=sys.argv[1]; print("yes" if any(i["title"]==t for i in json.load(sys.stdin)) else "no")' "$TITLE")
+          if [ "$EXISTING" = "yes" ]; then
+            echo "Open issue already exists for: $TITLE"
+            exit 0
+          fi
+
+          BODY=$(python3 - <<'PYEOF'
+          import json, os, textwrap
+
+          d = json.loads(os.environ["PATCH_JSON"])
+          print(textwrap.dedent(f"""\
+              A new official Wild Rift patch has been detected on Riot's site.
+
+              - **Patch:** {d.get("patch", "")}
+              - **Known in `patches.json`:** {d.get("known", "")}
+              - **Title:** {d.get("title", "")}
+              - **Publish Date:** {d.get("publishDate", "")}
+              - **Riot Link:** {d.get("url", "")}
+
+              ### Checklist
+              - [ ] Update `patches.json` in `yooyoo78/Drakewise`
+              - [ ] Update `tools/overrides/riot_official.json` in `yooyoo78/Drakewise`
+              - [ ] Run **Daily Stats Pack** (`daily-stats.yml`) manually via `workflow_dispatch`
+              """))
+          PYEOF
+          )
+          gh issue create --title "$TITLE" --body "$BODY"
+          echo "Opened issue: $TITLE"

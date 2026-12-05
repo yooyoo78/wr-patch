@@ -4,9 +4,13 @@
 
 - repo นี้ (สาธารณะ) เก็บแพ็กข้อมูล OTA ที่เซ็นแล้วของ 2 แอป: **Drakewise** (ไฟล์ที่ root + `icons/`) และ **WR-AI Studio** (`wrai/`)
 - โฟลเดอร์ `tools/` มีสคริปต์ครบสำหรับสร้าง เซ็น ตรวจ และเช็กแพตช์ใหม่ บน GitHub runner ได้เลย ไม่ต้องใช้ Hark
-- งานที่ต้องเขียนเป็น GitHub Actions (ยังไม่ได้เขียน):
-  1. **อัปเดตสถิติรายวัน** 02:00 น. เวลาไทย (`cron: "0 19 * * *"`): ดึงข้อมูล WrTrueMeta → สร้างแพ็ก Drakewise → สร้างแพ็ก WR-AI → ตรวจ → push (packVersion +1 ทุกครั้ง)
-  2. **เฝ้าแพตช์** พุธ+พฤหัส 08:00 น. เวลาไทย (`cron: "0 1 * * 3,4"`): `tools/check_riot_patch.py` ถ้าเจอแพตช์ใหม่ให้เปิด issue แจ้ง
+- งาน GitHub Actions ที่ติดตั้งแล้ว:
+  1. **อัปเดตสถิติรายวัน (`.github/workflows/daily-stats.yml`)** เวลา 14:00 น. เวลาไทย (`cron: "0 7 * * *"`, หลังแหล่งสถิติอัปเดตตอน 06:00 UTC): ดึงข้อมูล WrTrueMeta → สร้างแพ็ก Drakewise → สร้างแพ็ก WR-AI → ตรวจ → push (เพิ่ม `packVersion` +1 เฉพาะเมื่อข้อมูลจริงเปลี่ยน)
+  2. **เฝ้าแพตช์ (`.github/workflows/patch-watch.yml`)** วันพุธและพฤหัส 08:00 น. เวลาไทย (`cron: "0 1 * * 3,4"`): รัน `tools/check_riot_patch.py` ถ้าเจอแพตช์ใหม่ให้เปิด Issue แจ้งเตือน (ไม่สร้างหรือเซ็นแพ็กอัตโนมัติ)
+- **วิธีสั่งรันด้วยตนเอง (Manual Run):** ไปที่แท็บ **Actions** ของ repo `yooyoo78/wr-patch` → เลือก workflow ที่ต้องการ (**Daily Stats Pack** หรือ **Patch Watch**) → กด **Run workflow** → เลือก branch `main` → กด **Run workflow**
+- **ความหมายของแต่ละ Issue ที่ระบบเปิดอัตโนมัติ:**
+  - `Daily stats pack failed validation`: แพ็กที่สร้างใหม่ไม่ผ่านการตรวจ `tools/validate_pack.py` (เช่น ลายเซ็นไม่ตรง, sha256 ไม่ตรง, ไฟล์ใหญ่เกิน, ค่า rate นอกช่วง 0–100, จำนวนแชมเปียนลดลง >30%, หรือ `packVersion` ไม่เพิ่มขึ้น) ระบบจะ **หยุดทันทีและไม่ push** — ให้เปิดดู log ท้าย Issue เพื่อแก้ไขต้นเหตุก่อนรันใหม่
+  - `New Wild Rift patch <patch> detected`: พบแพตช์ทางการใหม่บนเว็บ Riot ที่ยังไม่มีใน `patches.json` — ให้มนุษย์อัปเดต `patches.json` และ `tools/overrides/riot_official.json` ใน repo `yooyoo78/Drakewise` แล้วค่อยสั่งรัน **Daily Stats Pack** ด้วยตนเอง
 - Secrets ที่ต้องเพิ่มใน repo นี้: `PACK_SIGNING_KEY_PEM` (วางไฟล์ PEM คีย์ส่วนตัวทั้งไฟล์) และ `DATA_REPOS_TOKEN` (fine-grained PAT อ่านอย่างเดียว ของ Drakewise + wildrift-scraper-private)
 - กฎ: ห้ามแตะ `secret.txt` • ถ้าขั้นใดล้มเหลวให้หยุด ไม่ push (fail closed) • ห้ามใช้ข้อมูล wrmeta.net • ข้อมูลทางการของ Riot ทับข้อมูลชุมชนเสมอ (ทำเป็นขั้นสุดท้าย) • ให้เครดิต WrTrueMeta • ห้าม commit คีย์ส่วนตัว/โทเคน
 
@@ -52,7 +56,7 @@ Tools needed on the runner: python3 (3.10+), `pip install -r tools/requirements.
 
 ## 3. Workflow A: daily stats update (tier / win / pick / ban / builds, both apps)
 
-Schedule `cron: "0 19 * * *"` (UTC) = 02:00 Asia/Bangkok. Also allow `workflow_dispatch`.
+Schedule `cron: "0 7 * * *"` (UTC) = 14:00 Asia/Bangkok. Also allow `workflow_dispatch`.
 `permissions: contents: write`. `concurrency: { group: wr-patch-publish, cancel-in-progress: false }`.
 
 Commands in order (bash, `set -euo pipefail`, working dir = wr-patch checkout):

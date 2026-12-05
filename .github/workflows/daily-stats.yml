@@ -1,0 +1,172 @@
+name: Daily Stats Pack
+
+on:
+  schedule:
+    - cron: "0 7 * * *" # 14:00 Asia/Bangkok (after stats source refreshes at 06:00 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: wr-patch-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout wr-patch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Checkout Drakewise (private)
+        uses: actions/checkout@v4
+        with:
+          repository: yooyoo78/Drakewise
+          path: _src/Drakewise
+          token: ${{ secrets.DATA_REPOS_TOKEN }}
+
+      - name: Checkout wildrift-scraper-private (private)
+        uses: actions/checkout@v4
+        with:
+          repository: yooyoo78/wildrift-scraper-private
+          path: _src/wildrift-scraper-private
+          token: ${{ secrets.DATA_REPOS_TOKEN }}
+
+      - name: Checkout WR-AI-studio- (public)
+        uses: actions/checkout@v4
+        with:
+          repository: yooyoo78/WR-AI-studio-
+          path: _src/WR-AI-studio-
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install -r tools/requirements.txt
+
+      - name: Set up and verify signing key
+        env:
+          PACK_SIGNING_KEY_PEM: ${{ secrets.PACK_SIGNING_KEY_PEM }}
+        run: |
+          set -euo pipefail
+          set +x
+          if [ -z "${PACK_SIGNING_KEY_PEM:-}" ]; then
+            echo "PACK_SIGNING_KEY_PEM secret is empty or not set" >&2
+            exit 1
+          fi
+          umask 077
+          KEYF="$RUNNER_TEMP/pack.pem"
+          printf '%s\n' "$PACK_SIGNING_KEY_PEM" > "$KEYF"
+          openssl pkey -in "$KEYF" -pubout | diff -u tools/pack_public_key.pem -
+          echo "PACK_SIGNING_KEY_FILE=$KEYF" >> "$GITHUB_ENV"
+
+      - name: Create baseline worktree
+        run: |
+          set -euo pipefail
+          git worktree add "$RUNNER_TEMP/baseline" HEAD
+
+      - name: Compute next pack versions and Bangkok date
+        run: |
+          set -euo pipefail
+          DW=$(python3 tools/next_pack_version.py drakewise)
+          WR=$(python3 tools/next_pack_version.py wrai)
+          DATE=$(TZ=Asia/Bangkok date +%Y.%m.%d)
+          WR_DATE=$(TZ=Asia/Bangkok date +%Y-%m-%d)
+          echo "DW=$DW" >> "$GITHUB_ENV"
+          echo "WR=$WR" >> "$GITHUB_ENV"
+          echo "DATE=$DATE" >> "$GITHUB_ENV"
+          echo "WR_DATE=$WR_DATE" >> "$GITHUB_ENV"
+
+      - name: Build Drakewise and WR-AI packs
+        run: |
+          set -euo pipefail
+          bash tools/build_drakewise.sh "$DW" "$DATE"
+          bash tools/build_wrai.sh "$WR" "$WR_DATE"
+
+      - name: Validate packs against baseline
+        id: validate
+        run: |
+          set -euo pipefail
+          set +e
+          python3 tools/validate_pack.py --drakewise . --wrai wrai --baseline "$RUNNER_TEMP/baseline" 2>&1 | tee "$RUNNER_TEMP/validate.log"
+          RC=${PIPESTATUS[0]}
+          set -e
+          exit "$RC"
+
+      - name: Open issue on validation failure
+        if: failure() && steps.validate.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          TAIL=$(tail -n 60 "$RUNNER_TEMP/validate.log" || true)
+          BODY=$(printf "Daily stats pack validation failed on run %s.\n\n\`\`\`\n%s\n\`\`\`\n" \
+            "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            "$TAIL")
+          gh issue create \
+            --title "Daily stats pack failed validation" \
+            --body "$BODY"
+
+      - name: Check for real data changes
+        id: check_changes
+        run: |
+          set -euo pipefail
+          CHANGED=$(python3 - "$RUNNER_TEMP/baseline" <<'PYEOF'
+          import json, os, subprocess, sys
+
+          baseline = sys.argv[1]
+
+          # 1. Check Drakewise data files (root *.json except manifest.json, and icons/)
+          r = subprocess.run(
+              ["git", "status", "--porcelain", "--", "*.json", ":!manifest.json", "icons/"],
+              capture_output=True, text=True, check=True
+          )
+          if r.stdout.strip():
+              print("true")
+              sys.exit(0)
+
+          # 2. Check WR-AI patch_pack.json ignoring packVersion and lastUpdated
+          def norm_wrai(path):
+              with open(path, encoding="utf-8") as f:
+                  d = json.load(f)
+              d.pop("packVersion", None)
+              d.pop("lastUpdated", None)
+              return d
+
+          old_wrai = os.path.join(baseline, "wrai", "patch_pack.json")
+          new_wrai = os.path.join("wrai", "patch_pack.json")
+          if not os.path.isfile(old_wrai) or norm_wrai(old_wrai) != norm_wrai(new_wrai):
+              print("true")
+              sys.exit(0)
+
+          print("false")
+          PYEOF
+          )
+          echo "changed=$CHANGED" >> "$GITHUB_OUTPUT"
+          if [ "$CHANGED" = "false" ]; then
+            echo "No data files changed (only manifests/version stamps). Reverting pack paths and skipping commit."
+            git checkout -- manifest.json ./*.json icons wrai/manifest.json wrai/patch_pack.json
+            git clean -fd icons/
+          fi
+
+      - name: Commit and push updated packs
+        if: steps.check_changes.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          git add manifest.json ./*.json icons wrai/manifest.json wrai/patch_pack.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Daily stats: Drakewise pack #$DW, WR-AI pack #$WR ($DATE)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Cleanup signing key and baseline worktree
+        if: always()
+        run: |
+          rm -f "$RUNNER_TEMP/pack.pem"
+          git worktree remove --force "$RUNNER_TEMP/baseline" 2>/dev/null || rm -rf "$RUNNER_TEMP/baseline"
