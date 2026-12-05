@@ -1,12 +1,13 @@
 {
   "schema": 2,
-  "packVersion": 8,
-  "dataVersion": "2026.12.04b",
-  "source": "Core: Drakewise (official Riot patch notes and champion pages). Extras: WrTrueMeta (community data). Pack icons: Riot Wild Rift champion pages.",
+  "packVersion": 9,
+  "dataVersion": "2026.12.05",
+  "minAppVersion": 21,
+  "source": "Core: Drakewise (official Riot patch notes and champion pages). Extras: WrTrueMeta (community data). Pack icons: Riot Wild Rift champion pages. Riot official fields override community data.",
   "files": {
     "builds": { "path": "builds.json", "sha256": "bd500db7f4aa30307db96404a8590ccdd7c7091a43da6e96ec7dfc7a153253d4" },
     "champion_details": { "path": "champion_details.json", "sha256": "8e9dd7761e5b8aaa0edcb8625c9f4595b778fe4bf5a679d863bf9bb5bfb1beb1" },
-    "champions": { "path": "champions.json", "sha256": "04cbe7b294078ad248a42437f144be89d3f23930ff849abc386eac0689a57c3c" },
+    "champions": { "path": "champions.json", "sha256": "c630c247ceb93b077d64f5d758737cab87e8f94d4e1d2d18d85e419a63c4c4e5" },
     "counters": { "path": "counters.json", "sha256": "6261e5191126c0eb78e5ece9316e5eb7ad616dccd529c99798eeb3ece04b4a8e" },
     "draft": { "path": "draft.json", "sha256": "5f00a61450c6cfeb7b8b9ff91746cae653d2063f64bbbcfba183c8e7393a9b73" },
     "icon:abilities/reksai_e": { "path": "icons/abilities/reksai_e.webp", "sha256": "11f62453380ed15f12de14a3fbacf1441afef16097667fb4625281b0e1051573" },
@@ -22,5 +23,5 @@
     "runes": { "path": "runes.json", "sha256": "61901d6430c31417112d82e2a4fcee48274273d20a28728a97d6888181e300c3" },
     "spells": { "path": "spells.json", "sha256": "5ebd54b8c3271a4f65171647943382451556bb0ab75251d32960ee35887b84c0" }
   },
-  "signature": "MEUCIQDxWACjoc92Sp9L9C9r2PpIP9jbOu+dY4haW9YUeh8kxwIgaZQ9aDKOC3hOKaW9MSNe9EPlilpNbdzH4D5Wi1Rh22U="
+  "signature": "MEYCIQDsD/fIRMGt3WeudJyZxf+2m9tiDePfzPCY2jASxPsgQAIhAN1ilK8jgLHvUTqRbGzi9VPZh0UlT8HM+n35d0BN59WC"
 }
