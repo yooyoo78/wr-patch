@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "note": "Riot official fields. Applied LAST by tools/apply_riot_overrides.py (also run at the end of tools/import_wrtruemeta.py), so community imports never revert them. Only the fields listed here are touched.",
+  "champions": {
+    "reksai": {
+      "roles": ["FIGHTER", "TANK"],
+      "difficulty": 1,
+      "abilities": {
+        "P": "Fury of the Xer'Sai",
+        "Q": "Queen's Wrath / Prey Seeker",
+        "W": "Burrow / Unburrow",
+        "E": "Furious Bite / Tunnel",
+        "R": "Void Rush"
+      },
+      "officialSource": "Role, difficulty and ability names: https://wildrift.leagueoflegends.com/en-us/champions/reksai/ (Riot). Ratings and plans are Drakewise estimates.",
+      "checked": "2026-12-05"
+    }
+  }
+}
