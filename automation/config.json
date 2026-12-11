@@ -5,7 +5,7 @@
   "sourceRepos": {
     "drakewise": { "slug": "yooyoo78/Drakewise", "private": true, "checkoutPath": "_src/Drakewise", "ref": "main" },
     "scraper": { "slug": "yooyoo78/wildrift-scraper-private", "private": true, "checkoutPath": "_src/wildrift-scraper-private", "ref": "main", "note": "WrTrueMeta data; its own workflow scrape-cn.yml updates CN rates daily at 06:00 UTC" },
-    "wraiStudio": { "slug": "yooyoo78/WR-AI-studio-", "private": false, "checkoutPath": "_src/WR-AI-studio-", "ref": "main" }
+    "wraiStudio": { "slug": "yooyoo78/WR-AI-studio-", "private": true, "checkoutPath": "_src/WR-AI-studio-", "ref": "main" }
   },
   "paths": {
     "drakewisePackDir": ".",
@@ -23,15 +23,15 @@
     "patchWatch": { "cron": "0 1 * * 3,4", "timezone": "UTC", "local": "Wed + Thu 08:00 Asia/Bangkok" }
   },
   "currentPacks": {
-    "drakewise": { "packVersion": 9, "dataVersion": "2026.12.05", "minAppVersion": 21, "manifest": "manifest.json" },
-    "wrai": { "packVersion": 13, "patchVersion": "7.3g", "manifest": "wrai/manifest.json" },
-    "note": "Informational snapshot (2026-12-06). The source of truth is the manifests; use tools/next_pack_version.py."
+    "drakewise": { "packVersion": 11, "dataVersion": "2026.12.06", "minAppVersion": 21, "manifest": "manifest.json" },
+    "wrai": { "packVersion": 15, "patchVersion": "7.3g", "manifest": "wrai/manifest.json" },
+    "note": "Informational snapshot. The source of truth is the manifests; use tools/next_pack_version.py."
   },
   "dataVersionFormat": "YYYY.MM.DD in Asia/Bangkok (append a letter b, c... for a second publish the same day)",
   "limits": { "maxFileBytes": 8388608, "maxPackBytes": 33554432, "maxChampionDropPct": 30, "rateRange": [0, 100] },
   "secrets": {
     "PACK_SIGNING_KEY_PEM": "ECDSA P-256 private key PEM (same key for both apps), pasted as-is; write it to a temp file with mode 600 and pass the path as PACK_SIGNING_KEY_FILE",
-    "DATA_REPOS_TOKEN": "fine-grained PAT, resource owner yooyoo78, repositories yooyoo78/Drakewise + yooyoo78/wildrift-scraper-private, permission Contents: Read-only (Metadata: read is added automatically)"
+    "DATA_REPOS_TOKEN": "fine-grained PAT, resource owner yooyoo78, repositories: yooyoo78/Drakewise + yooyoo78/wildrift-scraper-private + yooyoo78/WR-AI-studio-, permission Contents: Read-only (Metadata: read is added automatically)"
   },
   "workflowPermissions": { "contents": "write", "note": "the built-in GITHUB_TOKEN pushes to wr-patch; DATA_REPOS_TOKEN is only for checking out the private repos" },
   "concurrencyGroup": "wr-patch-publish",
