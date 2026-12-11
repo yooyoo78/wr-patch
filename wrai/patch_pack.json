@@ -1,8 +1,8 @@
 {
- "packVersion": 17,
- "patchVersion": "7.3g",
+ "packVersion": 18,
+ "patchVersion": "7.3h",
  "lastUpdated": "2026-12-11",
- "sourceLabel": "Wild Rift Patch 7.3g OTA Pack • data: WrTrueMeta (wrtruemeta.com) + official Riot patch notes",
+ "sourceLabel": "Wild Rift Patch 7.3h OTA Pack • data: WrTrueMeta (wrtruemeta.com) + official Riot patch notes",
  "champions": [
   {
    "id": "darius",
@@ -143,7 +143,7 @@
    "midPlanTh": "หาจังหวะอ้อมข้างด้วย Glory Enchant เก็บ 5 สแต็กจากแทงค์แล้วแฟลชสับตัวบาง",
    "latePlanEn": "Peel divers off your ADC first to unlock Noxian Might before diving the enemy backline.",
    "latePlanTh": "ช่วยตีตัวล้วงฝั่งศัตรูให้ครบ 5 สแต็กก่อน แล้วค่อยพุ่งปิดคิลแครี่ฝั่งตรงข้าม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -285,7 +285,7 @@
    "midPlanTh": "ดันเวฟข้างให้ไวแล้ววิ่ง 1 มาช่วยไฟต์มังกร/Herald",
    "latePlanEn": "Soak enemy engage with 2 and execute priority dive threats with 4.",
    "latePlanTh": "ยืนแนวหน้ารับสกิลด้วย 2 แล้วใช้ 4 ปิดตัวล้วงที่เลือดต่ำ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -427,7 +427,7 @@
    "midPlanTh": "กดดันดันป้อมเลนข้างบังคับให้ศัตรูส่งคนมา 2 ตัว",
    "latePlanEn": "Flank or split-push opposite Baron; drop 4 on the closest target to trigger AoE heal.",
    "latePlanTh": "แยกดันฝั่งตรงข้ามบารอน หรือเปิด 4 ใส่ตัวใกล้สุดเพื่อเอาวงฮีลช่วยทีม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -569,7 +569,7 @@
    "midPlanTh": "คุมไฟต์มังกรช่วงไอเทม 2 ชิ้น เปิด 4 ลุยแนวหน้า",
    "latePlanEn": "Use Stasis after eating focus fire so your team cleans up while you wait for 1 cooldown.",
    "latePlanTh": "ใช้ Stasis ดึงจังหวะเมื่อโดนรุมเพื่อรอคูลดาวน์ 1 รอบถัดไป",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": [
@@ -739,7 +739,7 @@
    "midPlanTh": "หาจังหวะพุ่ง 4 ใส่แครี่และเมจศัตรูในไฟต์ชิงมังกร",
    "latePlanEn": "Stick to the enemy ADC with 3 Attack Speed slow and Frozen Heart aura.",
    "latePlanTh": "เข้าประชิดแครี่ศัตรู กด 3 + Frozen Heart ตัดความเร็วโจมตีทันที",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": [
@@ -933,7 +933,7 @@
    "midPlanTh": "เปิด Ghost วิ่งไล่กดดันเมจและแครี่ฝั่งศัตรู",
    "latePlanEn": "Frontline endlessly; pop 4 early at ~60% HP before enemy burst finishes you.",
    "latePlanTh": "ยืนค้ำแนวหน้า กด 4 ตั้งแต่เลือดราว 60% อย่ารอจนใกล้ตายแล้วโดนตัดฮีล",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": [
@@ -1103,7 +1103,7 @@
    "midPlanTh": "เก็บ 4 ไว้อุ้มตัวแทงค์ศัตรูทุ่มใส่แครี่หรือเมจ",
    "latePlanEn": "Hold 2 until Grit bar is glowing full, then Flash+2 to guarantee center true damage.",
    "latePlanTh": "รอหลอด Grit เต็มแล้วกด 2 หรือ Flash+2 ให้อยู่กลางลำแสง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": [
@@ -1299,7 +1299,7 @@
    "midPlanTh": "เดินเกมแก๊งเลนกลางด้วย 3 เกี่ยวกำแพง + 4 ขัง",
    "latePlanEn": "Flank from fog of war and trap enemy carries inside 4.",
    "latePlanTh": "ซุ่มมุมมืดแล้วใช้ 3+4 ขังแครี่ตัวเก่งของศัตรู",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -1443,7 +1443,7 @@
    "midPlanTh": "ขโมยอัลติที่เปลี่ยนเกมในไฟต์มังกร/ริฟท์เฮรัลด์",
    "latePlanEn": "Weave passive autos between spells and use Stasis while waiting for 2 heal.",
    "latePlanTh": "แทรกตีปกติระหว่างสกิลและกด Stasis รอคูลดาวน์ 2 รอบสอง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -1638,7 +1638,7 @@
    "midPlanTh": "โถมเปิดไฟต์ช่วงกลางเกม รีบปิดป้อมและเก็บมังกร",
    "latePlanEn": "Pivot into kick-peel or Insec kicks onto enemy carries with GA.",
    "latePlanTh": "เปลี่ยนมาเล่นเตะแครี่กลับมา หรือเตะตัวล้วงออกจากแครี่ทีมเรา",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -1779,7 +1779,7 @@
    "midPlanTh": "เก็บ 4 ล็อกตัวที่เกิดที่สุดของศัตรูในไฟต์มังกร",
    "latePlanEn": "Either initiate on a carry without Stasis or peel assassins off your ADC.",
    "latePlanTh": "ล็อกเป้าแครี่ที่ไม่มี Stasis หรือใช้ 4 หยุดแอสซาซินที่ล้วงแครี่เรา",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -1918,7 +1918,7 @@
    "midPlanTh": "กลิ้งชนแล้วยั่วยุแครี่หรือ Yasuo ให้ตีสะท้อนตายเอง",
    "latePlanEn": "Peel or dive with 4+1+Glory; build Force of Nature if AP threats scale.",
    "latePlanTh": "เปิด 4+1 พุ่งกลางวง ออก Force of Nature ทันทีถ้าฝั่งตรงข้ามมีเมจแรง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -2060,7 +2060,7 @@
    "midPlanTh": "ดักเก็บตัวเดินเดี่ยวและอ้อมหลังวางหัวใจ 2 ก่อนเปิดคอมโบ",
    "latePlanEn": "Wait for enemy Stasis/CC to drop, then burst priority carry and 4 out.",
    "latePlanTh": "รอให้ศัตรูใช้ Stasis หรือ CC ไปก่อนแล้วล้วงตัวบางด้วย 3+1+4",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -2201,7 +2201,7 @@
    "midPlanTh": "อัปเกรด 1 ก่อนเพื่อฟาร์มมังกรไวและดักเก็บตัวเดินหมุนเลน",
    "latePlanEn": "Evolve 3 or 2; play patiently on flanks and jump in once enemies drop below 40%.",
    "latePlanTh": "อัปเกรด 3 หรือ 2 รอจังหวะศัตรูแตกแถวแล้วกระโดดเก็บคิลรีเซ็ต",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -2345,7 +2345,7 @@
    "midPlanTh": "กางหมอก 3 รอบมังกรกดดันวิชั่นและหาจังหวะเปิด",
    "latePlanEn": "Wait for your frontline to chunk 1 enemy, then chain possessions across the fight.",
    "latePlanTh": "ให้แทงค์เปิดก่อน พอศัตรูตาย 1 ตัวให้รีบสิงร่างรีเซ็ตคอมโบ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -2489,7 +2489,7 @@
    "midPlanTh": "เคลียร์เวฟไวแล้วเดินตามตัวงัดลอยของทีม",
    "latePlanEn": "Don't blindly 4 into 5 enemies; play behind Wind Wall and shred frontline with 4 Armor Pen.",
    "latePlanTh": "อย่ารีบกด 4 เข้ากลางวง 5 คน ยืนหลังกำแพงลมตีแนวหน้าก่อน",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -2631,7 +2631,7 @@
    "midPlanTh": "เดินแก๊งเลนข้างทุกครั้งที่ 4 พร้อม",
    "latePlanEn": "Fish for Charm picks from fog of war and kite back with 4 charges.",
    "latePlanTh": "ดักปา 3 จากมุมมืดใส่ตัวเดินแหลมแล้วใช้ 4 ปรับตำแหน่ง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -2773,7 +2773,7 @@
    "midPlanTh": "เดินลง Dragon Lane ไล่ล้วงแครี่ที่ยังไม่ออก Stasis",
    "latePlanEn": "Never engage first; wait for CC/Stasis to be spent, then 4 the backline carry.",
    "latePlanTh": "ห้ามเปิดก่อน รอศัตรูใช้ CC และ Stasis แล้วค่อยพุ่ง 4 ปิดตัวบาง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": [
@@ -2944,7 +2944,7 @@
    "midPlanTh": "คุมพุ่มแม่น้ำ ดักจับ 1 แล้วปิดคอมโบ 3+4 ทันที",
    "latePlanEn": "Stay at maximum range behind frontline; shield allies with 2 and poke before objectives.",
    "latePlanTh": "ยืนหลังสุดในระยะสกิล ตอดเลือดก่อนเข้าไฟต์และกางโล่ 2 ให้เพื่อน",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": [
@@ -3111,7 +3111,7 @@
    "midPlanTh": "แปะบอล 3 บนตัวป่าหรือแทงค์แล้วกด 4 ตอนเข้าวง",
    "latePlanEn": "Zone Dragon/Baron pits and punish clumped enemies with 1+4+2.",
    "latePlanTh": "วางบอลคุมปากหลุมมังกร/บารอน ดูดศัตรูที่ยืนซ้อนกัน",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -3252,7 +3252,7 @@
    "midPlanTh": "วางกับดัก 2 ใต้เท้าตัวเองทันทีเมื่อตัวล้วงพุ่งเข้ามา",
    "latePlanEn": "Kite with evolved 1 speed and melt front-to-back with 4 + Liandry.",
    "latePlanTh": "ไคท์ด้วย 1 และปล่อยพายุ 4 กดดันแนวหน้าศัตรู",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -3393,7 +3393,7 @@
    "midPlanTh": "วางลูกแก้วไว้ 2 ลูกก่อนยิง 3 สตั๊นแล้วปิดด้วย 4",
    "latePlanEn": "Stay behind frontline and threaten instant stun + 4 on anyone stepping up.",
    "latePlanTh": "ยืนหลังแทงค์ รอสตั๊นตัวที่ก้าวแหลมแล้วปิดคิลทันที",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -3535,7 +3535,7 @@
    "midPlanTh": "เดินคุมตีป้อมและมังกร เน้นรอดชีวิตเพื่อรอ Passive ทำงาน",
    "latePlanEn": "Stay at max rocket range; buy QSS vs CC or Stasis/GA vs divers.",
    "latePlanTh": "ยืนยิงระยะสุดปลายจรวด ออก QSS แก้ CC หรือ Stasis กันตัวล้วง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -3677,7 +3677,7 @@
    "midPlanTh": "ตาม CC ของเพื่อนด้วย 4 เพื่อเก็บตัวหลุดตำแหน่ง",
    "latePlanEn": "Use evolved 3 stealth to reposition away from bruisers while melting tanks.",
    "latePlanTh": "ใช้ 3 ล่องหนหลบแนวหน้าแล้วละลายแทงค์ด้วย Passive",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -3818,7 +3818,7 @@
    "midPlanTh": "ใช้ความได้เปรียบเร่งเกมเอาป้อมนอกและมังกร",
    "latePlanEn": "Kite front-to-back with 4 and 3; don't dash forward into CC.",
    "latePlanTh": "อย่าแดชไปข้างหน้าสุ่มสี่สุ่มห้า ใช้ 4 ตอดก่อนเข้ายิง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -3958,7 +3958,7 @@
    "midPlanTh": "ช่วงได้ Trinity ตอดตัดเลือดศัตรูก่อนไฟต์มังกรเกิด",
    "latePlanEn": "Weave autos between Qs and kite forever with Serylda slow.",
    "latePlanTh": "แทรกยิงปกติระหว่าง 1 และสโลว์ศัตรูด้วย Serylda",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -4100,7 +4100,7 @@
    "midPlanTh": "รีบคุมมังกรเพราะ 3+Smite ปิดอ็อบเจกต์ได้แน่นอน",
    "latePlanEn": "Use 4 defensively to rescue your support or interrupt assassins.",
    "latePlanTh": "ใช้ 4 ดึงซัพพอร์ตหนีหรือทุ่มใส่ตัวล้วง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -4240,7 +4240,7 @@
    "midPlanTh": "ย้ายมาดันป้อมกลางให้แตก อย่าเดินเดี่ยว",
    "latePlanEn": "Line traps in front of your team during sieges and kite with 3+Headshot.",
    "latePlanTh": "วางกับดักหน้าแนวทีมเวลาขึ้นบ้านศัตรู เก็บ 3 ไว้ถอยหนี",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -4382,7 +4382,7 @@
    "midPlanTh": "เดินคุมวิชั่นมังกรและแวะแก๊งเลนกลางด้วย 4",
    "latePlanEn": "Lock down priority carries—or peel divers off your fed ADC with 1.",
    "latePlanTh": "เปิด 4 ล็อกตัวดาเมจศัตรู หรือเก็บ 1 ไว้สตั๊นตัวล้วงแครี่เรา",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -4523,7 +4523,7 @@
    "midPlanTh": "โยนตะเกียง 2 ดึงป่าข้ามกำแพงมาแก๊ง",
    "latePlanEn": "Stand behind carries to offer Lantern escape and peel divers with 3+4.",
    "latePlanTh": "ยืนตำแหน่งพร้อมโยนตะเกียงช่วยแครี่และกันตัวล้วงด้วย 3+4",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -4662,7 +4662,7 @@
    "midPlanTh": "เดินประกบแครี่ตลอดเวลา เก็บ 2 ไว้เสกตัวที่พุ่งมาล้วงเท่านั้น",
    "latePlanEn": "Layer Exhaust + 2 + 4 + Locket to make your carry unkillable.",
    "latePlanTh": "ซ้อน Exhaust + 2 + 4 + Locket ปกป้องแครี่จนจบไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -4800,7 +4800,7 @@
    "midPlanTh": "มองมินิแมพตลอดเพื่อกด 4 ช่วยเพื่อนอีกฝั่งของแผนที่",
    "latePlanEn": "Stay well behind your backline; drop 3 Silence on divers.",
    "latePlanTh": "ยืนหลังสุด วาง 3 ใบ้ใต้เท้าตัวที่พุ่งเข้ามาล้วง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -4938,7 +4938,7 @@
    "midPlanTh": "เก็บโล่ 3 ไว้บล็อกอัลติสำคัญของศัตรู",
    "latePlanEn": "Peel divers by applying Passive autos and splitting fights with 4.",
    "latePlanTh": "แปะ Passive สตั๊นตัวล้วงและใช้ 4 แบ่งจังหวะไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -5081,7 +5081,7 @@
    "midPlanTh": "กด 4 ล็อกเป้าตัวล้วงหรือแครี่คล่องตัวในไฟต์มังกร",
    "latePlanEn": "Spread Passive roots onto multiple divers in teamfights.",
    "latePlanTh": "ตีแชร์ Passive ล็อกขาใส่ศัตรูหลายตัวที่พุ่งเข้ามา",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": [
@@ -5276,7 +5276,7 @@
    "midPlanTh": "ปั้นให้ถึง 125+ สแต็กก่อนไฟต์มังกร เก็บ 3 ไว้บินข้ามกำแพงหนี",
    "latePlanEn": "At 225 stacks, spam 1 onto enemy frontline—True Damage burn + execute melts tanks.",
    "latePlanTh": "หลัง 225 สแต็กสแปม 1 ใส่แนวหน้า เผาแทงค์และประหารตัวบางอัตโนมัติ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -5419,7 +5419,7 @@
    "midPlanTh": "เปิดไฟต์มังกรด้วย 4 + Rylai เพื่อให้ศัตรูหนีออกจากวงดูดเลือดไม่ได้",
    "latePlanEn": "Use Stasis during 4 Demonic Ascension—you keep draining & healing while invulnerable.",
    "latePlanTh": "กด Stasis ระหว่างเปิด 4 จะยังคงดูดเลือดศัตรูรอบข้างต่อไปได้แม้เป็นทอง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": [
@@ -5589,7 +5589,7 @@
    "midPlanTh": "อ้อมข้างจากจุดอับสายตาแล้วพุ่ง 4 จับแครี่ศัตรูทันที",
    "latePlanEn": "Dive after enemy hard CC is spent; cycle Eclipse + Sterak shield + 4 omnivamp.",
    "latePlanTh": "รอให้ศัตรูปล่อยสกิลสตั๊นก่อนค่อยพุ่งเข้าไปปั่นกลางวงไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -5758,7 +5758,7 @@
    "midPlanTh": "ใช้ความเร็วจาก Passive เดินปักวาร์ดคุมมังกรและซ้อนเลนอื่น",
    "latePlanEn": "Stay glued to your carries; press 4 the moment divers commit.",
    "latePlanTh": "ยืนประกบแครี่ กด 4 ผลักตัวล้วงทันทีที่ศัตรูพุ่งเข้ามา",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": []
@@ -5899,7 +5899,7 @@
    "midPlanTh": "รอไฟต์มังกรที่ศัตรูยืนเกาะกลุ่มแล้วโยน 4 ชิ่งพร้อม 3+2 ระเบิด Passive",
    "latePlanEn": "Unload 4+3+2 onto clustered frontline; Rylai slow traps the whole enemy team.",
    "latePlanTh": "สาดคอมโบใส่แนวหน้าที่เดินเกาะกัน Rylai จะสโลว์ทั้งทีมให้ Passive ระเบิดซ้ำ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "CURATED_META_ESTIMATE",
    "laneOverrides": [
@@ -6068,7 +6068,7 @@
    "midPlanTh": "เดินแก๊งเลนข้าง ลอบสังหารแครี่ศัตรู และซุ่มดักไฟต์มังกร",
    "latePlanEn": "Flank backline with Shroud and execute priority carries using 4(2).",
    "latePlanTh": "อ้อมหลังล้วงแครี่ตัวหลัก ใช้ 2 ดึงจังหวะและปิดฉากด้วย 4(2)",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -6211,7 +6211,7 @@
    "midPlanTh": "ใช้ 2 พรางตัวเดินโรมมิ่ง ล่าศัตรูที่มีมาร์กเพื่อชุบชีวิตเพื่อน",
    "latePlanEn": "Play as secondary marksman; swing in cleanups after enemy CC is spent.",
    "latePlanTh": "ยืนยิงแบบแครี่รอง รอศัตรูใช้ CC หมดแล้วโหน 3 เข้าเก็บกวาด",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -6352,7 +6352,7 @@
    "midPlanTh": "เป็นตัวเปิดไฟต์หลักหน้ามังกรหรือบารอน กด 4 แทงค์ป้อมและดาเมจ",
    "latePlanEn": "Peel enemy assassins off your ADC or find multi-target flash pulverize.",
    "latePlanTh": "ผลักตัวล้วงออกจากแครี่ หรือหาจังหวะ Flash + 1 งัดหมู่พลิกเกม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -6492,7 +6492,7 @@
    "midPlanTh": "เปิดไฟต์หน้ามังกร ปา 1 เข้ากลางวงแล้วกดอัลติ 4 ล็อกแครี่ศัตรู",
    "latePlanEn": "Stay in frontline or flank with Bandage Toss to chain-CC enemy carries.",
    "latePlanTh": "ยืนแนวหน้าหรือลอบปา 1 สตั๊นล็อกแครี่ศัตรูให้เพื่อนรุมสังหาร",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -6633,7 +6633,7 @@
    "midPlanTh": "เก็บสตั๊นให้พร้อมแล้วเดินโรมมิ่ง ใช้ Flash + 4 วันช็อตแครี่ในเลนข้าง",
    "latePlanEn": "Hide in fog of war; engage teamfight with surprise multi-target Tibbers stun.",
    "latePlanTh": "ดักซุ่มในพุ่มไม้ เปิดไฟต์ด้วย Tibbers สตั๊นหมู่หลายตัวให้เพื่อนร่วมทีมตาม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -6776,7 +6776,7 @@
    "midPlanTh": "หาจังหวะยิงอัลติ 4 เปิดสตั๊นให้เพื่อนร่วมทีมเข้าเก็บคิล",
    "latePlanEn": "Stay in backline; keep enemies permanently slowed with 1 active DPS.",
    "latePlanTh": "ยืนหลังสุดของทีมไฟต์ เปิด 1 ยิงสโลว์และทำ DPS ต่อเนื่องจากระยะปลอดภัย",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -6944,7 +6944,7 @@
    "midPlanTh": "รวมตัวไฟต์มังกร วาง 3 ปิดทางแคบและพ่นสโลว์ด้วย Rylai",
    "latePlanEn": "Unleash screen-wide The Skies Descend in teamfights to win the match.",
    "latePlanTh": "ใช้อัลติเมตขนาดยักษ์สตั๊นหมู่และส่งคลื่นกระแทกเก็บกวาดทั้งทีม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -7084,7 +7084,7 @@
    "midPlanTh": "เปิดอุโมงค์พาเพื่อนข้ามกำแพงแก๊งเลนกลาง ใช้ 4 ล็อกเป้าศัตรูที่เดินหลง",
    "latePlanEn": "Golden stasis key enemy carries or stall Baron pit so team can arrive.",
    "latePlanTh": "แช่แข็งแครี่ศัตรูให้ออกจากไฟต์ หรือหยุดเวลาบารอนรอเพื่อนมาสมทบ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -7225,7 +7225,7 @@
    "midPlanTh": "เคลียร์วอร์ดในแม่น้ำ ซุ่มดักดึงตัวบางที่เดินผ่านไปช่วยเลน",
    "latePlanEn": "Hook the enemy ADC or Mage before objective spawns to force 5v4.",
    "latePlanTh": "ดึงแครี่หรือเมจศัตรูก่อนมังกร/บารอนเกิด เพื่อสร้างความได้เปรียบ 5v4",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -7367,7 +7367,7 @@
    "midPlanTh": "สแปมมิสไซล์ 4 ตอดเลือดศัตรูให้ยุบก่อนแย่งมังกร",
    "latePlanEn": "Maintain max range poke; shred tanks with Gatling Gun and crit rockets.",
    "latePlanTh": "ยืนยิงตอดระยะไกล เปิดปืนกล 3 ลดเกราะต้านเวทแทงค์ศัตรู",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -7510,7 +7510,7 @@
    "midPlanTh": "หาจังหวะ 1 เข้าแนวหน้าแล้วพุ่ง 3 รวบ 4 กลางวงทีมไฟต์มังกร",
    "latePlanEn": "Look for multi-target Moonfall and immediately pop Stasis to survive burst.",
    "latePlanTh": "กดอัลติรวบเป้าหมายหลายตัวแล้วกด Stasis ทันทีเพื่อรอเพื่อนตามดาเมจ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -7678,7 +7678,7 @@
    "midPlanTh": "ดันพังป้อมแรกและเก็บคิลปลดล็อกทองสแต็กเพื่อเร่งออกไอเทมหลัก",
    "latePlanEn": "Position safely with support peel; shred incoming tanks with raw axe damage.",
    "latePlanTh": "ยืนหลังซัพพอร์ต ปาขวานใส่ศัตรูที่อยู่ใกล้สุด ละลายแนวหน้าด้วยคริติคอล",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -7821,7 +7821,7 @@
    "midPlanTh": "พุ่งล้วงแครี่ด้วยคอมโบ 3-1 และระเบิดพาสซีฟ กด 4 ย้อนหนีหรือสวนดาเมจ",
    "latePlanEn": "Split push or flank backline; bait enemy ultimates then rewind with Chronobreak.",
    "latePlanTh": "ดันเลนข้างหรือดักล้วงหลัง ล่อให้ศัตรูใช้อัลติแล้วกด 4 สวนกลับ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -7989,7 +7989,7 @@
    "midPlanTh": "เช็กวิชั่นด้วยหุ่นไล่กา แล้วหาจังหวะยืนหลังกำแพงชาร์จ 4 กระโดดใส่กลางวงมังกร",
    "latePlanEn": "Find flank angles over terrain to land a 5-man Terrify Crowstorm into Stasis.",
    "latePlanTh": "หาเหลี่ยมโดด 4 จากเงามืดให้ติดสถานะกลัวทั้งทีมแล้วกด Stasis ดูดเลือดซ้ำ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -8158,7 +8158,7 @@
    "midPlanTh": "โยน 4 ระยะไกลใส่แครี่ศัตรู แล้วพุ่ง 1-2-3 ปิดคิลทันที",
    "latePlanEn": "Assassinate backline threats and use 3 + Stasis to buy time for your team.",
    "latePlanTh": "ล้วงสังหารตัวหลักในแนวหลัง ใช้ 3 และ Stasis หลบดาเมจรอจังหวะหนี",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -8300,7 +8300,7 @@
    "midPlanTh": "คอยดูมินิแมพ กดอัลติ 4 เหาะลงมาช่วยเพื่อนในเลนข้างหรือไฟต์มังกร",
    "latePlanEn": "Serve as frontline initiator; channel Flash-2 taunt into enemy carries.",
    "latePlanTh": "ยืนเปิดไฟต์แนวหน้า ใช้ Flash + ชาร์จ 2 ยั่วยุแครี่ศัตรูให้ทีมรุมตี",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -8471,7 +8471,7 @@
    "midPlanTh": "หาจังหวะดักพุ่ม 3 + Flash สตั๊นเปิดแครี่ศัตรูหน้ามังกร",
    "latePlanEn": "Use Explosive Cask to split enemy frontline and isolate backline targets.",
    "latePlanTh": "ปา 4 แยกแนวหน้าและแนวหลังศัตรูออกจากกันเพื่อทำลายรูปขบวนไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -8666,7 +8666,7 @@
    "midPlanTh": "ล่อสู้ใกล้กำแพงเพื่อให้กระสุน 1 ระเบิดสะท้อนกำแพงทันที",
    "latePlanEn": "Drop 2 on enemy carries and execute low health targets with Collateral Damage.",
    "latePlanTh": "ปาควัน 2 ปิดการมองเห็นของแครี่ศัตรู แล้วยิงอัลติ 4 ปิดดาเมจ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -8808,7 +8808,7 @@
    "midPlanTh": "ดันเลนข้าง ดวลชนะแทงค์ทุกตัว และกด Ghost วิ่งเติมทีมไฟต์",
    "latePlanEn": "Activate Hallowed Mist in teamfights to ignore backline poke while slicing tanks.",
    "latePlanTh": "เปิดม่าน 2 กันดาเมจแนวหลังศัตรู แล้วตัด 1 และปาเข็ม 4 ละลายแนวหน้า",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -8976,7 +8976,7 @@
    "midPlanTh": "อ้อมด้านข้างเปิด Ghost แล้วใช้อัลติ 4 พุ่งทำให้แครี่ศัตรูติดสถานะกลัว",
    "latePlanEn": "Dive priority targets in teamfights and sustain through burst with 2 active.",
    "latePlanTh": "พุ่งล้วงตัวหลักในทีมไฟต์ เปิด 2 ดูดเลือดเพื่อยืนสู้จนจบไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -9118,7 +9118,7 @@
    "midPlanTh": "ไปตั้งป้อมล่วงหน้าหน้ามังกร ใช้ 4 อัปเกรดป้อมยักษ์ยิงคุมพื้นที่",
    "latePlanEn": "Defend base or siege towers; use 4-3 bouncing grenade to initiate team CC.",
    "latePlanTh": "ตั้งรับหน้าป้อมหรือตีบ้าน ใช้ 4-3 ปาระเบิดชิ่งสตั๊นหมู่เปิดจังหวะไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -9262,7 +9262,7 @@
    "midPlanTh": "วางรอยแยก QE ขวางทางแคบหน้ามังกร และรวบศัตรูด้วย EE ให้ติดพาสซีฟ",
    "latePlanEn": "Land Spiraling Despair (4) into enemy cluster; detonate multi-signature explosions.",
    "latePlanTh": "ปาอัลติ 4 ใส่กลุ่มศัตรู รอระเบิดสโลว์แล้วสแปมสกิลจุดชนวนลายเซ็นกวาดทั้งทีม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -9405,7 +9405,7 @@
    "midPlanTh": "ปา 4 ใส่กลุ่มศัตรูในแม่น้ำ พุ่ง 1 ไล่เก็บตัวที่มีมาร์กทีละตัว",
    "latePlanEn": "Wait for initial CC to land; flank backline and eliminate marksman with Bladesurge.",
    "latePlanTh": "รอให้ทีมเปิดไฟต์ แล้วพุ่ง 1 สับแครี่แนวหลังศัตรูให้หายไปในเสี้ยววินาที",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -9547,7 +9547,7 @@
    "midPlanTh": "ใช้อัลติเมตขังแครี่ศัตรูที่ไม่มีสกิลแดชในทีมไฟต์มังกร",
    "latePlanEn": "Act as primary engage; 3-1-4 into backline and pop Gargoyle to absorb damage.",
    "latePlanTh": "เปิดไฟต์แนวหน้า 3-1 พุ่งขัง 4 แล้วกด Gargoyle แทงค์ดาเมจให้ทีม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -9689,7 +9689,7 @@
    "midPlanTh": "ดันเลนข้างคนเดียว ตีป้อมแตกในไม่กี่วินาทีด้วยสแต็กตีไว",
    "latePlanEn": "Leap onto enemy carry with Counter Strike ready, pop 4 to tank team burst.",
    "latePlanTh": "กระโดด 1 ควง 3 สตั๊นใส่แครี่ กด 4 รับเกราะหนาแล้วทุบให้ดับ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -9859,7 +9859,7 @@
    "midPlanTh": "ยิงคอมโบ 3-1 บอลไฟฟ้าตอดศัตรูก่อนมังกรเกิดเพื่อเปิดทางให้ทีม",
    "latePlanEn": "Chunk squishy backline from fog of war; dive remaining targets with Hammer.",
    "latePlanTh": "ยิงตอดแครี่แนวหลังจากเงามืด แล้วเปลี่ยนเป็นค้อนพุ่งเข้าไปปิดเกม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -10000,7 +10000,7 @@
    "midPlanTh": "วางกับดักบัวในพุ่มแม่น้ำ กางอัลติ 4 สไนเปอร์เปิดไฟต์ให้เพื่อนเข้าชาร์จ",
    "latePlanEn": "Kite with critical strike speed surges; execute priority targets with 4th bullet.",
    "latePlanTh": "ยิงติดคริเพื่อรับสปีดวิ่งไคท์ และเก็บกระสุนนัดที่ 4 ประหารแครี่ศัตรู",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -10143,7 +10143,7 @@
    "midPlanTh": "กด Mantra 3 กางโล่หมู่เร่งสปีดให้เพื่อนร่วมทีมชิงตำแหน่งมังกร",
    "latePlanEn": "Group enemies with Transcendence (4) and peel incoming divers off your ADC.",
    "latePlanTh": "ใช้อัลติ 4 ดูดรวบศัตรูที่อยู่รวมกัน และใช้ 2 รูทตัวล้วงที่พุ่งเข้าหาแครี่",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -10312,7 +10312,7 @@
    "midPlanTh": "เร่งสะสมสแต็กไอเทมให้เต็ม วาร์ป 4 ดักเก็บศัตรูที่เดินหลงในเลนข้าง",
    "latePlanEn": "Blink directly onto enemy backline; one-shot ADC and clean up teamfight.",
    "latePlanTh": "วาร์ป 4 ข้ามกำแพงเข้าแนวหลัง ลบแครี่ศัตรูด้วยคอมโบเต็มแล้วไล่เก็บกวาด",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -10453,7 +10453,7 @@
    "midPlanTh": "รอให้ศัตรูใช้สกิลสตั๊นเปิดไปก่อน แล้ววาร์ป 3 เข้าหมุน 4 ปิดฉาก",
    "latePlanEn": "Chain Voracity resets across low-HP targets to wipe the entire enemy team.",
    "latePlanTh": "ไล่เก็บตัวเลือดน้อยเพื่อรีเซ็ตสกิล Shunpo วาร์ปฟันต่อเนื่องทั้งทีม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -10596,7 +10596,7 @@
    "midPlanTh": "ฟาร์มเลนข้างเร่งเลเวล 10 และ 15 จะเข้าร่วมไฟต์เมื่อมีอัลติเมต 4 เท่านั้น",
    "latePlanEn": "Carry teamfights from maximum range; pop 4 on self or frontline diver.",
    "latePlanTh": "ยืนยิงทำลายล้างจากระยะไกลสุด กด 4 อมตะเซฟตัวเองหรือตัวเปิดไฟต์ของทีม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -10738,7 +10738,7 @@
    "midPlanTh": "หลังแปลงร่าง ใช้ 3 เดินข้ามกำแพงล้วงฆ่าแครี่ หรือยืนดูดเลือดชนแนวหน้า",
    "latePlanEn": "Flank through base walls to pick off ADC; use Umbral Trespass to reset fight.",
    "latePlanTh": "เดินทะลุกำแพงฐานล้วงแครี่ ใช้ 4 สิงร่างหลบสกิลแล้วระเบิดปิดฉาก",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -10880,7 +10880,7 @@
    "midPlanTh": "อ้อมดักพุ่ม ใช้ 3 วิ่ง + Protobelt + Flash เข้ากลางวงแล้วเปิด 4 สตั๊นหมู่",
    "latePlanEn": "Initiate decisive 5v5 teamfights with Slicing Maelstrom followed immediately by Stasis.",
    "latePlanTh": "เปิดไฟต์ชี้ชะตาเกมด้วยอัลติเมตพายุสายฟ้า แล้วกด Stasis ทันทีเพื่อรอดาเมจระเบิด",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -11021,7 +11021,7 @@
    "midPlanTh": "ดวลในแม่น้ำ ใช้ 1 สลับยิงในวง 2 เพื่อลดคูลดาวน์กระโดดไคท์",
    "latePlanEn": "Drop Lamb's Respite to nullify enemy burst; prep 3 3rd hit execute when zone expires.",
    "latePlanTh": "กด 4 ป้องกันคอมโบเบิร์สศัตรู และเก็บสแต็ก 3 นัดที่ 3 ไว้ยิงประหารตอนเขตแดนหมด",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -11163,7 +11163,7 @@
    "midPlanTh": "กลิ้งเมล็ด 3 ใส่หลุมมังกร เมื่อโดนศัตรูให้กด 4 กล่อมหลับแล้วเข้าทุบ 2",
    "latePlanEn": "Skate around teamfight edges with 1 true damage; sleep entire enemy team for the win.",
    "latePlanTh": "วิ่งสเก็ตวนรอบนอกหมุน 1 ทรูดาเมจตอด กด 4 สตั๊นหลับทั้งทีมเพื่อปิดเกม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -11306,7 +11306,7 @@
    "midPlanTh": "ปล่อยอัลติเมต 4 จากเงามืดล็อกศัตรูทั้งทีมหน้าหลุมมังกร",
    "latePlanEn": "Target lock enemy hypercarry with untargetable 2; heal continuously with Sap Magic.",
    "latePlanTh": "พุ่ง 2 ล็อกแครี่ตัวหลักของศัตรู และตีสลับฟื้นเลือดพาสซีฟรับดาเมจแนวหน้า",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -11500,7 +11500,7 @@
    "midPlanTh": "รอให้ศัตรูใช้สกิลสตั๊นสำคัญไปก่อน แล้วกดอัลติ 4 พุ่งเข้าไปฟันแครี่",
    "latePlanEn": "1 through enemy team to dodge burst; use Meditate to tank remaining damage.",
    "latePlanTh": "ใช้ 1 หลบสกิลใหญ่ของศัตรู นั่งสมาธิ 2 รับดาเมจแล้วไล่สับเก็บคลีนไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -11640,7 +11640,7 @@
    "midPlanTh": "วางกองไฟ 2 ให้แครี่ยืนสาดกระสุนจากนอกระยะสกิลศัตรู",
    "latePlanEn": "Hold Breath of Life specifically to cleanse enemy initiation ultimates.",
    "latePlanTh": "เก็บอัลติ 4 ไว้กดล้างสถานะสตั๊นหมู่ให้ทีมทันทีที่ศัตรูเปิดไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -11781,7 +11781,7 @@
    "midPlanTh": "รอให้เพื่อนเปิดสตั๊น แล้วยืนหลังแนวกำแพงกางอัลติ 4 สาดกระสุนกวาดทั้งทีม",
    "latePlanEn": "Pair with wombo combo allies; position safely and fire Bullet Time into teamfight.",
    "latePlanTh": "ยืนแนวหลังสุด สาดอัลติ Bullet Time ทะลุแถวหน้าศัตรูเพื่อปิดไฟต์ชนะ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -11923,7 +11923,7 @@
    "midPlanTh": "ลากป่าศัตรูเข้ามิติ 4 ทันทีที่มังกรใกล้ตาย เพื่อให้เพื่อนกินมังกรฟรี",
    "latePlanEn": "Take out the enemy hypercarry into Death Realm; return with stolen stats to carry fight.",
    "latePlanTh": "ลากแครี่ศัตรูไปทุบตายในมิติ แล้วกลับมาพร้อมสเตตัสที่ขโมยมาล้างทีม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -12094,7 +12094,7 @@
    "midPlanTh": "ดักยิง 1 ในแม่น้ำ เดินเข้ากลางวงเปิดอัลติ 4 ล่ามโซ่แล้วกด Stasis",
    "latePlanEn": "Cast Black Shield on your hypercarry ADC so they can deal damage without fear of CC.",
    "latePlanTh": "ใส่โล่ดำ 3 ให้แครี่ตัวยิงของทีม เพื่อให้ยืนยิงได้อย่างปลอดภัยไม่โดนสตั๊น",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -12289,7 +12289,7 @@
    "midPlanTh": "ปล่อยคลื่น 4 เปิดไฟต์หรือตัดจังหวะศัตรูในพื้นที่แคบหน้ามังกร",
    "latePlanEn": "Peel your backline with Aqua Prison and buff hypercarry with 3 and 2.",
    "latePlanTh": "ปาฟองน้ำ 1 ดักจับตัวล้วง และบัฟ 3-2 ให้แครี่ยืนสาดดาเมจต่อเนื่อง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -12431,7 +12431,7 @@
    "midPlanTh": "ดันเลนข้างแยกดันเดี่ยว ทุบป้อมศัตรูและบีบให้ศัตรูต้องมา 2-3 คน",
    "latePlanEn": "Cast Wither on enemy ADC; activate Ghost and Fury of the Sands to run them down.",
    "latePlanTh": "กดสาป 2 ใส่แครี่ศัตรู เปิด Ghost และ 4 ตัวยักษ์วิ่งไล่ทุบทีละตัว",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -12574,7 +12574,7 @@
    "midPlanTh": "พุ่ง 3 ผ่านแนวหน้า กดอัลติ 4 ดูดรวบแครี่ศัตรูมารวมกันฟันกวาด",
    "latePlanEn": "Heal through entire teamfights with full crit lifesteal and shared veil.",
    "latePlanTh": "ยืนฟันสู้กลางวง ดูดเลือดเต็มหลอดตลอดเวลาด้วยคริติคอลและม่านน้ำ 2",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -12715,7 +12715,7 @@
    "midPlanTh": "แอบกินมังกรคนเดียวได้อย่างง่ายดาย กัด 1 คู่กับ Smite แย่งทุกอ็อบเจกต์",
    "latePlanEn": "Roll snowball into enemy engage; channel Absolute Zero in bush to trap carries.",
    "latePlanTh": "กลิ้งหิมะชนเปิดไฟต์ ซุ่มร่ายอัลติเมต 4 ในพุ่มไม้ดักระเบิดใส่แครี่",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -12857,7 +12857,7 @@
    "midPlanTh": "กด Ghost + อัลติ 4 วิ่งทะลุ CC ทุกอย่างเข้าไปสับแครี่แนวหลังศัตรู",
    "latePlanEn": "Frontline with Reckless Swing true damage; keep Ragnarok active by attacking.",
    "latePlanTh": "ฟาด 3 ทรูดาเมจใส่แนวหน้า และตีต่อเนื่องเพื่อยืดเวลา Ragnarok",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -12997,7 +12997,7 @@
    "midPlanTh": "แชร์สิทธิ์ Forge ให้เพื่อนซื้อไอเทมนอกฐาน และเรียกแกะไฟ 4 เปิดไฟต์ชิงมังกร",
    "latePlanEn": "Tank infinite damage in frontline; chain CC carries with 1-3 pillar knockups.",
    "latePlanTh": "ยืนแทงค์ดูดดาเมจแถวหน้า ใช้คอมโบเสา 1-3 น็อกอัปขัดจังหวะแครี่ศัตรู",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -13141,7 +13141,7 @@
    "midPlanTh": "เคลียร์เวฟแล้วใช้อัลติ 4 ตกลงมาดักหลังศัตรูในเลนล่างเพื่อเก็บคิล",
    "latePlanEn": "Lock down enemy carry with 2 stun; hold Aegis Assault to absorb teamfight focus.",
    "latePlanTh": "กระโดดสตั๊น 2 ล็อกแครี่ศัตรู แล้วกางโล่ 3 กันดาเมจสวนกลับของทีมศัตรู",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -13337,7 +13337,7 @@
    "midPlanTh": "ดำน้ำ 2 โรมมิ่งช่วยเลนกลาง ประหารศัตรูเลือดต่ำด้วยอัลติ 4 แจกทองให้ทีม",
    "latePlanEn": "Wait in fog of war for carries to drop below execution threshold; chain 4 resets.",
    "latePlanTh": "ซุ่มรอจังหวะในเงามืด เมื่อแครี่ศัตรูเลือดถึงขีดประหารให้กด 4 เก็บทีละตัว",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -13477,7 +13477,7 @@
    "midPlanTh": "เปิดอัลติ 4 วิ่งผ่านพุ่มไม้ชนเสน่ห์ศัตรูทั้งทีมแล้วกด 2 กระแทกลอยหมู่",
    "latePlanEn": "Disrupt backline carries or peel for your ADC using charm and double shield.",
    "latePlanTh": "วิ่งป่วนแครี่แนวหลัง หรือใช้เสน่ห์ 4 และโล่ 3 ป้องกันแครี่ของตัวเอง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -13619,7 +13619,7 @@
    "midPlanTh": "กดอัลติ 4 ตัวยักษ์ไดฟ์ป้อมเก็บคิล และคุมพื้นที่ไฟต์ชิงมังกร",
    "latePlanEn": "Flank enemy carries with double 3; destroy shields with empowered 2.",
    "latePlanTh": "อ้อมหลังแดช 3 สองจังหวะเข้าหาแครี่ ทำลายโล่ด้วย 2 แล้วเปิดทางให้เพื่อน",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -13762,7 +13762,7 @@
    "midPlanTh": "เปิดอัลติ 4 ล่องหนไล่ล่าลบแครี่ศัตรูที่เดินแยกฟาร์มคนเดียว",
    "latePlanEn": "Leap onto priority carry during teamfight initiation; use empowered 2 to cleanse and exit.",
    "latePlanTh": "กระโดดปลิดชีพแครี่ตัวหลัก แล้วใช้ 2 เสริมพลังล้างสตั๊นหนีออกมาอย่างปลอดภัย",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -13905,7 +13905,7 @@
    "midPlanTh": "เปิดอัลติ 4 จากในพุ่มไม้ พุ่งเข้ากลางวงสตั๊น 2 และ 1(3) น็อกอัปแครี่",
    "latePlanEn": "Execute fleeing targets with Wind Slash (4(2)); shield burst damage with Valor.",
    "latePlanTh": "ยิงคลื่นดาบ Wind Slash ปิดฉากตัวเลือดน้อย และใช้ 3 รับดาเมจสวน",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -14046,7 +14046,7 @@
    "midPlanTh": "ใช้ 2 ปัดกระสุนสำคัญของศัตรู แล้วพุ่ง 3 เข้าไปควงอัลติ 4 กวาดไฟต์",
    "latePlanEn": "Wait for major CC to land, dash in and unleash Inferno Trigger into QSS cleanse.",
    "latePlanTh": "รอให้ศัตรูใช้สตั๊นไปก่อน แล้วพุ่งเข้าหมุน 4 พร้อมกด QSS ล้างสถานะเพื่อปิดเกม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -14189,7 +14189,7 @@
    "midPlanTh": "มองมินิแมพ กดอัลติ 4 ยิงข้ามเลนช่วยเพื่อนและทำดาเมจปิดคิล",
    "latePlanEn": "Stand far behind frontline; snipe enemy carries with 700+ attack range.",
    "latePlanTh": "ยืนหลังสุดของทีมไฟต์ สไนป์แครี่ศัตรูด้วยระยะยิงสุดโหดที่เหนือกว่าทุกคน",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -14360,7 +14360,7 @@
    "midPlanTh": "ยิงอัลติ 4 ผ่านตัวเพื่อนแนวหน้าเพื่อยืดระยะชาร์มศัตรูในทางแคบ",
    "latePlanEn": "Cast echoed 2 during teamfights to provide colossal shielding and healing to entire team.",
    "latePlanTh": "กด 2 ร่ายเบิ้ลมอบโล่และฮีลยกทีม พลิกไฟต์ให้ทีมรอดตายและชนะไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -14555,7 +14555,7 @@
    "midPlanTh": "ดันเลนฝั่งตรงข้ามมังกร กดอัลติ 4 ใส่เพื่อนที่กำลังสู้เพื่อวาร์ปไปช่วยทันที",
    "latePlanEn": "Taunt multiple enemy carries with Flash-3; pop Spirit's Refuge to protect your team.",
    "latePlanTh": "ใช้ Flash + 3 พุ่งยั่วยุแครี่ศัตรู และเปิด 2 บล็อกดาเมจให้แครี่ของทีม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -14724,7 +14724,7 @@
    "midPlanTh": "เปิดอัลติ 4 แปลงร่างมังกร พ่นไฟ 3 ระเบิดใส่แครี่ศัตรูให้เลือดหายครึ่งหลอด",
    "latePlanEn": "Lead Dragon and Baron takes; initiate fights by carrying enemies with dragon flight.",
    "latePlanTh": "เป็นผู้นำในการเก็บมังกรและบารอน บินชน 4 ลากศัตรูเปิดทีมไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -14866,7 +14866,7 @@
    "midPlanTh": "เปิด Ghost และดื่มยา 4 วิ่งรมควันพิษใส่แนวหลังศัตรูให้ติดสโลว์ Rylai",
    "latePlanEn": "Fling enemy carries into your team; drop 2 adhesive to prevent flashes.",
    "latePlanTh": "วิ่งทุ่มแครี่ศัตรูส่งมาให้เพื่อนรุมตี วางกาว 2 ห้ามศัตรูใช้สกิลหนี",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -15006,7 +15006,7 @@
    "midPlanTh": "ใช้อัลติ 4 พุ่งชนป้อมเลนข้าง แยกดันบ้านด้วยเลือดมหาศาลจาก Heartsteel",
    "latePlanEn": "Unstoppable Onslaught into enemy team initiation; soak all abilities for your team.",
    "latePlanTh": "วิ่งชาร์จ 4 กลางวงทีมไฟต์ สตั๊นเปิดทางให้เพื่อนและยืนแทงค์ดูดดาเมจ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -15147,7 +15147,7 @@
    "midPlanTh": "เปิดอัลติ 4 วิ่งกวดนำทีมเข้าชาร์จไฟต์มังกรและตีป้อม",
    "latePlanEn": "Keep Ricochet active constantly with Navori resets; watch enemy backline melt from bounces.",
    "latePlanTh": "เปิด 2 ฟันชิ่งรัวๆ รีเซ็ตคูลดาวน์ด้วย Navori กระสุนชิ่งจะละลายแนวหลังศัตรูเอง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -15288,7 +15288,7 @@
    "midPlanTh": "รวมกลุ่ม 5 คน สแปม 2 กางโล่ฮีลและ 3 เร่งสปีดพาทีมเดินไฟต์",
    "latePlanEn": "Land Flash + Crescendo (4) on clustered enemy carries; keep whole team immortal.",
    "latePlanTh": "ใช้ Flash + อัลติ 4 สตั๊นแครี่ศัตรู และสแปมออร่าช่วยเพื่อนเก็บชัยชนะ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -15431,7 +15431,7 @@
    "midPlanTh": "วางเห็ดพิษดักรอบทางเข้ามังกรและพุ่มไม้ในแม่น้ำล่วงหน้าก่อนเริ่มไฟต์",
    "latePlanEn": "Blind the enemy ADC or Master Yi in teamfight; let mushroom field whittle enemy team.",
    "latePlanTh": "ยิง 1 ตาบอดใส่แครี่ตัวยิงของศัตรู ให้ดงเห็ดพิษสโลว์เผาเลือดศัตรูจนทีมไฟต์พัง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -15573,7 +15573,7 @@
    "midPlanTh": "ดันเลนข้างคนเดียว แปะระเบิด 3 ใส่ป้อมแล้วเปิด 1 ยิงพังป้อมในเสี้ยววินาที",
    "latePlanEn": "Outrange all enemies with Draw a Bead passive; jump in to clean up resets.",
    "latePlanTh": "ยิงจากระยะไกลสุดด้วยพาสซีฟเลเวลสูง กระโดด 2 ไล่เก็บกวาดเมื่อศัตรูเริ่มตาย",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -15716,7 +15716,7 @@
    "midPlanTh": "ดันเลนข้างเดี่ยวอย่างต่อเนื่อง ไดฟ์ฆ่าศัตรูใต้ป้อมด้วยอัลติเมตอมตะ 4",
    "latePlanEn": "Pop Ghost and spin 3 into backline; force enemy carries to flee while you slaughter.",
    "latePlanTh": "กด Ghost ควงดาบ 3 พุ่งล้วงแครี่ศัตรู สับแหลก 5 วินาทีจนศัตรูแตกกระเจิง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -15857,7 +15857,7 @@
    "midPlanTh": "กดอัลติ 4 เปิดวิชั่นทั้งแมพ วาร์ปดักหลังเลนล่างพร้อมถือไพ่เหลืองสตั๊น",
    "latePlanEn": "Lock down enemy carries with Gold Card stun; kite backline while spamming 1 poke.",
    "latePlanTh": "ล็อกเป้าสตั๊นแครี่ศัตรูด้วยไพ่เหลืองทุก 6 วินาที และปา 1 ตอดเลือดจากระยะปลอดภัย",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -16000,7 +16000,7 @@
    "midPlanTh": "ล่องหน 1 อ้อมไปดักหลังแครี่ เปิดอัลติ 4 สาดกระสุนทะลุเก็บดับเบิ้ลคิล",
    "latePlanEn": "Open teamfights from maximum range with 4 + Ghost; wipe enemy backline in 3 seconds.",
    "latePlanTh": "ยืนยิงจากระยะไกลสุดด้วยอัลติ 4 + Ghost กระสุนเจาะทะลุทั้งทีมปิดเกม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -16168,7 +16168,7 @@
    "midPlanTh": "เปิดปืนกล 2 ค้างไว้เคลียร์เวฟ ยิงฉมวก 4 ลากประหารศัตรูและสตั๊นหมู่",
    "latePlanEn": "Fling priority diver with 3; execute frontline tank to terrify enemy carries.",
    "latePlanTh": "พุ่งทุ่ม 3 ล็อกเป้าหมาย แล้วลากประหารตัวแทงค์ศัตรูเพื่อให้แครี่ศัตรูติดสถานะกลัว",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -16311,7 +16311,7 @@
    "midPlanTh": "เปิด 2 ง้าง 1 ยิงสไนป์ตัดเลือดศัตรูก่อนชิงมังกร ยิงอัลติ 4 ตรึงแครี่เปิดไฟต์",
    "latePlanEn": "Stay far back behind tanks; execute retreating enemies with max charge Piercing Arrows.",
    "latePlanTh": "ยืนหลังแนวหน้า ยิงสไนป์ 1 เต็มกำลังเก็บศัตรูที่กำลังถอยหนี",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -16454,7 +16454,7 @@
    "midPlanTh": "เมื่อได้ BotRK เปิดอัลติ 4 กลิ้ง 1 ล่องหนสลับยิงไคท์เก็บคิลในทีมไฟต์",
    "latePlanEn": "Melt frontline tanks with Silver Bolts % true damage, then chase down remaining backline.",
    "latePlanTh": "ยิงทรูดาเมจ 2 ละลายแทงค์แนวหน้า แล้วเปิด Ghost กลิ้งไล่ล่าแครี่ศัตรูจนหมดทีม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -16623,7 +16623,7 @@
    "midPlanTh": "กางกรง 3 ดักจับศัตรูในแม่น้ำ ทิ้งอุกกาบาต 2 และ 1 เบิร์สเลือดฮวบ",
    "latePlanEn": "One-shot enemy carries with point-and-click Primordial Burst (4).",
    "latePlanTh": "กดอัลติเมต 4 ลบแครี่หรือตัวล้วงของศัตรูออกจากเกมทันทีในคลิกเดียว",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -16764,7 +16764,7 @@
    "midPlanTh": "ยิงอัลติ 4 ข้ามแม่น้ำโดนแครี่ กดพุ่งเข้าไประเบิด 2-1 วันช็อต",
    "latePlanEn": "Chain Shadow Surge resets across enemy teamfights; fear entire backlines.",
    "latePlanTh": "พุ่งเก็บคิลเพื่อรีเซ็ตอัลติ 4 เหาะไล่ล่าแครี่ทีละตัวจนชนะทีมไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -16906,7 +16906,7 @@
    "midPlanTh": "เน้นฟาร์มเร่งไอเทมหลัก สาดอัลติ 4 ใส่กลุ่มศัตรูในทีมไฟต์มังกร",
    "latePlanEn": "Pop Ghost + Flash into enemy backline; charge 3, drop 4, and dive with 2 for instant pentakill.",
    "latePlanTh": "เปิด Ghost + Flash พุ่งเข้าหาแครี่ ชาร์จ 3 สาด 4 ดำน้ำ 2 ระเบิดหายทั้งทีม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -17049,7 +17049,7 @@
    "midPlanTh": "ใช้อัลติ 4 ปิดป้อมศัตรู ไดฟ์ฆ่าคู่ต่อสู้ร่วมกับเพื่อนร่วมทีม",
    "latePlanEn": "Frontline teamfights; chain 2 bites to sustain and disrupt carries with 1.",
    "latePlanTh": "ยืนชนแนวหน้า กัด 2 ฟื้นฟูเลือดต่อเนื่อง และวิ่ง 1 สตั๊นหยุดแครี่ศัตรู",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -17219,7 +17219,7 @@
    "midPlanTh": "กระโดดอัลติ 4 จากระยะไกลล็อกขังแครี่ศัตรูในทีมไฟต์",
    "latePlanEn": "Tank frontline damage with 3 fear; duel and heal through remaining threats.",
    "latePlanTh": "เปิด 3 คำรามรับดาเมจแล้วสตั๊นกลัวหมู่ ไล่กัดดูดเลือดเก็บกวาดไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -17362,7 +17362,7 @@
    "midPlanTh": "ล่องหน 2 อ้อมเข้ากลางวงไฟต์ หมุนอัลติ 4 งัดศัตรูลอยทั้งทีม",
    "latePlanEn": "Re-cast Cyclone 4(2) to chain CC carries; shred frontline tanks with Golden Staff.",
    "latePlanTh": "กดหมุน 4(2) ซ้ำล็อกแครี่ศัตรู และฟาด 1 ลดเกราะละลายแนวหน้า",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -17530,7 +17530,7 @@
    "midPlanTh": "เก็บอัลติ 4 ไว้กดหลบอัลติเมตตัวล้วงศัตรู แล้วดึง 3 สวนกลับ",
    "latePlanEn": "Shred frontline with 2 active; recall massive feather fields to execute multiple enemies.",
    "latePlanTh": "เปิด 2 ยิงรัวละลายแนวหน้า แล้วดึงขนนก 3 ทั้งสนามปิดฉากทีมไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -17671,7 +17671,7 @@
    "midPlanTh": "คุมอ็อบเจกต์ เปิดอัลติ 4 ปัดศัตรูกระเด็นและกันดาเมจจากระยะไกล",
    "latePlanEn": "Dive priority carry; use Crescent Guard to survive while locking them down.",
    "latePlanTh": "พุ่งล้วงแครี่ตัวหลัก เปิด 4 กันดาเมจจากภายนอกวงเพื่อสังหารเป้าหมาย",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -17814,7 +17814,7 @@
    "midPlanTh": "ถอดจิต 3 จากในพุ่มไม้ ปาดอัลติ 4 รวบแครี่ศัตรูมารวมกันฟันกวาด",
    "latePlanEn": "Wipe entire teams with 1(3) knockup and Fate Sealed; return safely with Soul Unbound.",
    "latePlanTh": "เปิดไฟต์ด้วย 1(3) น็อกอัปตามด้วยอัลติ 4 สับคริติคอล 100% แล้ววาร์ปกลับอย่างปลอดภัย",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -17954,7 +17954,7 @@
    "midPlanTh": "ย้ายไปสิงตัวที่เกิดที่สุดของทีม (เช่น Olaf หรือ Darius) สแปม 3 วิ่งไล่ฆ่า",
    "latePlanEn": "Unleash Final Chapter (4) from host to root entire enemy team during engage.",
    "latePlanTh": "เปิดอัลติ 4 จากร่างเพื่อน ล็อกสตั๊นศัตรูทั้งทีมเพื่อปิดฉากทีมไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -18095,7 +18095,7 @@
    "midPlanTh": "สไลด์ 3 ข้ามกำแพงแม่น้ำ เปิดอัลติ 4 ระเบิดสายฟ้าแล้ววิ่งวนยิงชิ่ง",
    "latePlanEn": "Maintain infinite Overcharge stacks; run circles around enemy team while chain lightning melts them.",
    "latePlanTh": "รักษาสแต็กความเร็ววิ่ง Overcharge ไคท์วนรอบทีมไฟต์ ยิงสายฟ้ากวาดล้างทั้งทีม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -18237,7 +18237,7 @@
    "midPlanTh": "หว่านกับระเบิด 3 ขวางทางแคบ ยิงอัลติ 4 นิวเคลียร์ลงกลางหลุมมังกร",
    "latePlanEn": "Siege enemy base towers; use Satchel Charge (2) to bounce yourself away from divers.",
    "latePlanTh": "ตีป้อมฐานศัตรูจากระยะไกล ใช้ 2 ระเบิดดีดตัวเองหนีข้ามกำแพงเวลาศัตรูพุ่งเข้ามา",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -18378,7 +18378,7 @@
    "midPlanTh": "ยิงฟองน้ำ 3 ทะลุกำแพงป่าให้แครี่หลับ แล้วง้าง 1 ยิงปลุกวันช็อต",
    "latePlanEn": "Use 4 Portal Jump to extend Paddle Star range; one-shot squishies before teamfights begin.",
    "latePlanTh": "เปิดประตู 4 เพื่อยืดระยะดาวตก 1 สไนป์ลบแครี่ศัตรูก่อนที่ไฟต์จะเริ่ม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -18521,7 +18521,7 @@
    "midPlanTh": "ล็อกรากไม้ 3 ปิดทางแคบ แล้วกดอัลติ 4 สวนกลางวงมังกรให้ต้นไม้กระหน่ำยิง",
    "latePlanEn": "Zone enemy team with Rylai's slow plants; catch enemy carry with 3 root into 4 wombo.",
    "latePlanTh": "ใช้ต้นไม้ติดสโลว์ Rylai โซนพื้นที่ ล็อก 3 ใส่แครี่ตามด้วย 4 ปิดฉาก",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -18688,7 +18688,7 @@
    "midPlanTh": "อ้อมจากมุมอับข้ามกำแพง 3 กด 4 ล่องหนล้วงแครี่ก่อนไฟต์มังกร",
    "latePlanEn": "Hold 3 vault escape routes; wait out enemy Stasis before committing 1+Passive.",
    "latePlanTh": "เก็บทางหนีข้ามกำแพงไว้เสมอ รอศัตรูกด Stasis แล้วค่อยปิดคิล",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -18854,7 +18854,7 @@
    "midPlanTh": "ส่ง 3 ข้ามกำแพงเปิด 2 ล็อกหมู่แล้วกด 4 ใส่ตัวเองเพื่อปลุกหุ่นน้ำแข็ง",
    "latePlanEn": "Either point-click 4 the enemy hypercarry or peel your ADC with instant CC.",
    "latePlanTh": "กด 4 ล็อกตัวทำดาเมจหลักศัตรูหรือเก็บไว้กันแครี่ฝั่งเรา",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -18996,7 +18996,7 @@
    "midPlanTh": "หามุมชนกำแพงด้วย 3 รอบป่าและเปิด 2 กันตัวล้วงให้แครี่",
    "latePlanEn": "Hold charged 4 to knock away enemy frontline or smite-stealers at Baron.",
    "latePlanTh": "เก็บ 4 ไว้เหวี่ยงจังเกิ้ลหรือแทงค์ศัตรูออกตอนชิงบารอน",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -19189,7 +19189,7 @@
    "midPlanTh": "วางอัลติ 4 เฉียงปิดทางเดินในไฟต์ชิงมังกรและเฮอรัลด์",
    "latePlanEn": "Zone enemy backline with 4 and shred frontline with Liandry + 1 Overheat.",
    "latePlanTh": "วาง 4 ตัดแนวหลังศัตรูออกจากแทงค์ แล้วเผาด้วย Liandry + 1",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -19356,7 +19356,7 @@
    "midPlanTh": "เลี้ยงเกจโกรธถึง 85% ก่อนมังกร แล้วกระโดด 3 แปลงร่างเหวี่ยง 4 อัดกำแพง",
    "latePlanEn": "Split-push with Mini Gnar mobility and join Baron fights in Mega form.",
    "latePlanTh": "ดันเลนข้างด้วยความพริ้วของร่างเล็ก แล้ววาร์ป/เดินเติมไฟต์ในร่าง Mega",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -19496,7 +19496,7 @@
    "midPlanTh": "ดันเลนไวแล้วใช้ 4 เปิดวาร์ปดักล้อมศัตรูหรือเติมไฟต์มังกร",
    "latePlanEn": "Kite front-to-back with Phase Rush + 3-1-2-1 machine-gun resets.",
    "latePlanTh": "ยืนไคท์ด้วย Phase Rush แล้วรัวคอมโบ 3-1-2-1 ละลายแนวหน้าศัตรู",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -19664,7 +19664,7 @@
    "midPlanTh": "กด 4 ดับไฟไล่เก็บแครี่หรือเมจที่เดินดันเวฟคนเดียว",
    "latePlanEn": "Hold 4 to break enemy teamfight vision and dive with 2 spell shield ready.",
    "latePlanTh": "ใช้ 4 ตัดวิชั่นตอนเริ่มไฟต์ แล้วพุ่งล้วงพร้อมเปิด 2 กันสกิลสวน",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -19804,7 +19804,7 @@
    "midPlanTh": "คอยเติม XP ให้แครี่และวิ่งตามประกบพร้อมบัฟ 3",
    "latePlanEn": "Never waste 4 early—wait for lethal burst animations on your carry.",
    "latePlanTh": "เก็บ 4 ไว้จังหวะแครี่กำลังจะโดนปิดคิลจริงๆ ในทีมไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -19972,7 +19972,7 @@
    "midPlanTh": "ใช้ 2 ล่องหนอ้อมเปิดอัลติ 4 ขังกลุ่มศัตรูรอบบ่อมังกร",
    "latePlanEn": "Dash across 4 edges to dodge skillshots while recasting 1 to execute low carries.",
    "latePlanTh": "วาร์ปสลับขอบวงอัลติ 4 หลบสกิลศัตรูและดึง 1 ปิดคิลแครี่",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -20139,7 +20139,7 @@
    "midPlanTh": "หาก 3 งัดโดนให้ต่อ 2 + 1 แล้วกดอัลติ 4 ยิง True Damage ทันที",
    "latePlanEn": "Stay behind frontline tanks; fire 4 only after assassin flankers are spotted.",
    "latePlanTh": "ยืนหลังแทงค์เสมอ อย่าเพิ่งเปิด 4 จนกว่าจะเห็นตำแหน่งตัวล้วงศัตรู",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -20305,7 +20305,7 @@
    "midPlanTh": "รวมกลุ่มหลังแนวหน้าเมื่อได้ BoRK + Runaan ละลายมังกรและแทงค์ได้ทันที",
    "latePlanEn": "Hit nearest tank with 1 shred + 2 active while holding 3 slow for divers.",
    "latePlanTh": "เปิด 1+2 ยิงตัวหน้าสุดที่เข้ามา ไม่ต้องฝืนเดินลึกไปยิงแนวหลัง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -20446,7 +20446,7 @@
    "midPlanTh": "ปาหอก 1 จากมุมอับ พุ่งร่างเสือเข้ากัดเฉพาะตัวบางที่ติดเครื่องหมาย Hunt",
    "latePlanEn": "Heal your ADC with 3 Attack Speed buff and chunk targets with 1 spears before committing.",
    "latePlanTh": "ช่วยฮีล+บัฟตีไว 3 ให้แครี่และปาหอก 1 ตอดตัดเลือดก่อนทีมไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": []
@@ -20587,7 +20587,7 @@
    "midPlanTh": "กด 3 เร่งสปีดแล้วกระโดด 2+4 รวบวงให้เพื่อนปล่อยสกิลหมู่",
    "latePlanEn": "Save 1 Shattering Strike to break key Gargoyle/Locket shields and lock carries with 4.",
    "latePlanTh": "เก็บ 1 ไว้ฟาดทำลายโล่สำคัญของศัตรูแล้วรวบ 4 กลางไฟต์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -20754,7 +20754,7 @@
    "midPlanTh": "ไล่ตอดเก็บสแต็กใส่ศัตรูหลายตัวในไฟต์แล้วกด 4 ปิดคิลพร้อมกัน",
    "latePlanEn": "Position behind frontline; reflect enemy engage projectiles with 2 to swing teamfights.",
    "latePlanTh": "ยืนหลังแทงค์ คอยจังหวะสะท้อนสกิลเปิดหรืออัลติแครี่ศัตรูด้วย 2",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -20934,7 +20934,7 @@
    "midPlanTh": "ตบเก็บ Heartsteel ในไฟต์กลางเกม และประสาน R กับ Smite ป่าเพื่อปิด Dragon/Herald ให้ชัวร์ 100%",
    "latePlanEn": "Act as an immovable frontline meatshield; Silence key assassins/mages with W and execute diving carries with Flash + Feast.",
    "latePlanTh": "ยืนค้ำแถวหน้าตัวใหญ่บดระยะ ใช้ W ใบ้เมจ/แอสซาซินและ Flash + R กัดปิดตัวที่หลุดเข้ามา",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -21132,7 +21132,7 @@
    "midPlanTh": "อาศัย Luden's + รองเท้ามานาดันเวฟไว แล้วเปิด R กางประตูมิติยึดพื้นที่บ่อมังกรก่อนศัตรู",
    "latePlanEn": "Stay behind frontline, drop W under diving bruisers, and poke carries with fully charged Memory Surge + Infinity Orb.",
    "latePlanTh": "ยืนซ้อนหลังแทงค์ โยน W ดักตัวที่พุ่งเข้ามาและชาร์จ Q ตอดแครี่ฝั่งตรงข้ามจากระยะปลอดภัย",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -21304,7 +21304,7 @@
    "midPlanTh": "หลังได้ Iceborn Gauntlet + รองเท้าเกราะ คุณจะคุมเลนข้างเก่งมาก เตรียม R ชนตัวอันตรายข้ามกำแพงป่า",
    "latePlanEn": "Stay in Warden form to absorb initial burst with Gargoyle & W, then cast All Out on an overextended carry to finish them.",
    "latePlanTh": "ยืนร่างแทงค์รับชุดแรกด้วย Gargoyle + W ก่อน แล้วค่อย R แยกแครี่ศัตรูที่หลุดตำแหน่งออกไปปิดเกม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -21475,7 +21475,7 @@
    "midPlanTh": "ดันเวฟรถถังแล้วเปิด R ตัดหลังเลนดราก้อนหรือบารอนเพื่อปิดทางหนีศัตรู",
    "latePlanEn": "Blanket choke points with Unraveled Earth (E) before objectives so enemy divers stun themselves upon dashing in.",
    "latePlanTh": "ปู E ดักทางแคบหน้ามังกร/บารอนล่วงหน้า ทำให้ตัวพุ่งศัตรูโดนสตั๊นทันทีที่กระโดดเข้ามา",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -21678,7 +21678,7 @@
    "midPlanTh": "บังคับไฟต์หน้ามังกรและ Herald โดยใช้ E ชนติดกำแพงแล้ว R ลากแครี่/ป่าฝั่งตรงข้ามออกมา",
    "latePlanEn": "Pop Gargoyle Enchant + W shield while engaging; focus on suppressing 1–2 fed carries rather than chasing tanks.",
    "latePlanTh": "เปิด Gargoyle + โล่ W นำเข้าไฟต์ เล็งล็อกตัวแบกฝั่งตรงข้ามด้วย R แทนที่จะเสียเวลากับแทงค์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -21854,7 +21854,7 @@
    "midPlanTh": "เมื่อครบ Yun Tal + Runaan's ให้เปิด R ในไฟต์มังกรเพื่อรีดดาเมจชิ่ง Q และยิงเลเซอร์ W ทะลุแนวหน้า",
    "latePlanEn": "Keep Quicksilver Sash ready for lockdown CC and kite backward using Untouchable Shadow (R-enhanced E) while melting frontline.",
    "latePlanTh": "เก็บ QSS ไว้ล้าง CC จับตาย ใช้ E ร่างอัลติพุ่งปรับมุมไคท์ แล้วยิงละลายแนวหน้าด้วยคริ+ดาเมจเวทผสม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -22032,7 +22032,7 @@
    "midPlanTh": "ดักเช็คตำแหน่งป่าศัตรูด้วย Tremor Sense ยิง Q ใต้มุดดินแปะมาร์กแล้วตามด้วย Void Rush ปิดตัวบาง",
    "latePlanEn": "Leave pre-built escape Tunnels near Dragon/Baron and follow up frontline CC rather than solo-diving 1v5.",
    "latePlanTh": "ขุดอุโมงค์สำรองไว้แถวบ่อมังกร/บารอนล่วงหน้า รอตัวเปิดแทงค์เข้าก่อนค่อยมุดไปเก็บแครี่",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "lastUpdated": "2026-12-11",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "laneOverrides": [
@@ -22080,7 +22080,7 @@
    "passiveDescTh": "เพิ่มพลังเทรดช่วงต้นเกมและต่อยอดสู่ไอเทมหลักสาย AD",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/long-sword.png"
   },
@@ -22098,7 +22098,7 @@
    "passiveDescTh": "เพิ่มพลังเคลียร์ครีปและตอดศัตรูช่วงต้นเกม",
    "counterTags": [],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/amplifying-tome.png"
   },
@@ -22116,7 +22116,7 @@
    "passiveDescTh": "เพิ่มเลือดตั้งต้นช่วยรอดจากจังหวะ All-in ต้นเกม",
    "counterTags": [],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/ruby-crystal.png"
   },
@@ -22134,7 +22134,7 @@
    "passiveDescTh": "ประหารครีปและฮีลเพื่อนร่วมเลน พร้อมสะสมทองซัพพอร์ต",
    "counterTags": [],
    "damageAffinity": "SUPPORT",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/relic-shield.png"
   },
@@ -22152,7 +22152,7 @@
    "passiveDescTh": "รับทองเมื่อสกิลหรือโจมตีโดนศัตรูและป้อม",
    "counterTags": [],
    "damageAffinity": "SUPPORT",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/spectral-sickle.png"
   },
@@ -22170,7 +22170,7 @@
    "passiveDescTh": "หลังใช้สกิล โจมตีปกติครั้งถัดไปแรงขึ้น 200% Base AD พร้อมวิ่งไว",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/trinity-force.png"
   },
@@ -22190,7 +22190,7 @@
     "ANTI_TANK_PCT_HP"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/divine-sunderer.png"
   },
@@ -22210,7 +22210,7 @@
     "ARMOR_PEN"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/black-cleaver.png"
   },
@@ -22230,7 +22230,7 @@
     "ANTI_TANK_PCT_HP"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/blade-of-the-ruined-king.png"
   },
@@ -22251,7 +22251,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/eclipse.png"
   },
@@ -22269,7 +22269,7 @@
    "passiveDescTh": "เพิ่มความแรงคริติคอลมหาศาล หัวใจของแครี่สายคริและ Yasuo",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/infinity-edge.png"
   },
@@ -22289,7 +22289,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/bloodthirster.png"
   },
@@ -22307,7 +22307,7 @@
    "passiveDescTh": "เพิ่มความเร็วโจมตีและวิ่งไคท์หนีแทงค์หรือไฟต์เตอร์ที่พุ่งเข้าใส่",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/phantom-dancer.png"
   },
@@ -22327,7 +22327,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/youmuus-ghostblade.png"
   },
@@ -22345,7 +22345,7 @@
    "passiveDescTh": "สกิลโจมตีแรงขึ้นตามอัตราคริและฟื้นฟูมานาเมื่อตีปกติ เหมาะกับ Smolder/Lucian",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/essence-reaver.webp"
   },
@@ -22363,7 +22363,7 @@
    "passiveDescTh": "โจมตีติดคริช่วยลดคูลดาวน์สกิล 1-3 ทันที เล่นคอมโบต่อเนื่อง",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/navori-quickblades.png"
   },
@@ -22384,7 +22384,7 @@
     "TENACITY"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/steraks-gage.png"
   },
@@ -22402,7 +22402,7 @@
    "passiveDescTh": "เพิ่มโบนัสเบิร์สเวทเมื่อชาร์จเต็ม ช่วยเคลียร์เวฟไวและตอดแรง",
    "counterTags": [],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/ludens-echo.png"
   },
@@ -22420,7 +22420,7 @@
    "passiveDescTh": "เพิ่มพลังเวททั้งหมดเป็นเปอร์เซ็นต์ ทำดาเมจเวททะลุทะลวงช่วงกลาง-ท้ายเกม",
    "counterTags": [],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/rabadons-deathcap.png"
   },
@@ -22440,7 +22440,7 @@
     "MAGIC_PEN"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/infinity-orb.png"
   },
@@ -22458,7 +22458,7 @@
    "passiveDescTh": "หลังใช้สกิล โจมตีปกติจะติดดาเมจเวทแรง เหมาะกับสายแอสซาซิน/บรูเซอร์เวท",
    "counterTags": [],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/lich-bane.png"
   },
@@ -22478,7 +22478,7 @@
     "ANTI_TANK_PCT_HP"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/riftmaker.png"
   },
@@ -22496,7 +22496,7 @@
    "passiveDescTh": "เพิ่มความเร็วโจมตีและดาเมจเวทบนการโจมตี เหมาะกับ Kai'Sa และไฟต์เตอร์เวท",
    "counterTags": [],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/nashors-tooth.png"
   },
@@ -22514,7 +22514,7 @@
    "passiveDescTh": "เพิ่มเลือด มานา และพลังเวทสะสมตามเวลา เหมาะกับ Swain และเมจสายชนแนวหน้า",
    "counterTags": [],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/rod-of-ages.png"
   },
@@ -22532,7 +22532,7 @@
    "passiveDescTh": "สกิลเวททุกชนิดทำให้ศัตรูช้าลง 30% เข้ากับ Brand และ Swain ได้ดีมาก",
    "counterTags": [],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/rylais-crystal-scepter.png"
   },
@@ -22550,7 +22550,7 @@
    "passiveDescTh": "ชาร์จตีศัตรูเพื่อเพิ่มพลังชีวิตสูงสุดถาวร ยิ่งเกมยาวยิ่งถึก",
    "counterTags": [],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/heartsteel.png"
   },
@@ -22568,7 +22568,7 @@
    "passiveDescTh": "ฟื้นฟูเลือดรวดเร็วเมื่ออยู่นอกการต่อสู้ (เมื่อมีโบนัสเลือด 1250+) และรับฮีล/โล่แรงขึ้น 30%",
    "counterTags": [],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/warmogs-armor.png"
   },
@@ -22586,7 +22586,7 @@
    "passiveDescTh": "เผาไหม้รอบตัวต่อเนื่อง ช่วยเคลียร์ป่า/เลนไว และกดดันแนวหน้า",
    "counterTags": [],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/sunfire-aegis.png"
   },
@@ -22608,7 +22608,7 @@
     "TENACITY"
    ],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/amaranths-twinguard.png"
   },
@@ -22626,7 +22626,7 @@
    "passiveDescTh": "ฮีลเพื่อนรอบข้างอัตโนมัติเมื่อกดฮีลหรือกางโล่ให้เพื่อน",
    "counterTags": [],
    "damageAffinity": "SUPPORT",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/harmonic-echo.png"
   },
@@ -22644,7 +22644,7 @@
    "passiveDescTh": "มอบความเร็วโจมตีและโบนัสดาเมจให้แครี่ทุกครั้งที่ฮีลหรือใส่โล่",
    "counterTags": [],
    "damageAffinity": "SUPPORT",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/ardent-censer.png"
   },
@@ -22665,7 +22665,7 @@
     "ANTI_ATTACK_SPEED"
    ],
    "damageAffinity": "ALL",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/plated-steelcaps.png"
   },
@@ -22686,7 +22686,7 @@
     "TENACITY"
    ],
    "damageAffinity": "ALL",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/mercurys-treads.png"
   },
@@ -22704,7 +22704,7 @@
    "passiveDescTh": "การโจมตีปกติฟื้นฟูเลือด +5 หน่วยต่อฮิต พร้อม +30% ความเร็วโจมตี (อัปเกรดขั้น 3 เป็น Gunmetal Greaves นาที 10:00+ ด้วย 1000g)",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/berserkers-greaves.png"
   },
@@ -22724,7 +22724,7 @@
     "MAGIC_PEN"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/boots-of-mana.png"
   },
@@ -22744,7 +22744,7 @@
     "ARMOR_PEN"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/boots-of-dynamism.png"
   },
@@ -22762,7 +22762,7 @@
    "passiveDescTh": "เพิ่มเร่งสกิล +15, ฟื้นมานา +50% และลดคูลดาวน์ Summoner Spell 15% (อัปเกรดขั้น 3 เป็น Crimson Lucidity นาที 10:00+ ด้วย 1000g)",
    "counterTags": [],
    "damageAffinity": "ALL",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/ionian-boots-of-lucidity.png"
   },
@@ -22784,7 +22784,7 @@
     "ANTI_AD_ARMOR"
    ],
    "damageAffinity": "ALL",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/zhonyas-hourglass.png"
   },
@@ -22805,7 +22805,7 @@
     "TENACITY"
    ],
    "damageAffinity": "ALL",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/quicksilver-sash.png"
   },
@@ -22825,7 +22825,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/gargoyle-stoneplate.png"
   },
@@ -22845,7 +22845,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/shurelyas-battlesong.png"
   },
@@ -22866,7 +22866,7 @@
     "ANTI_AP_BURST"
    ],
    "damageAffinity": "SUPPORT",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/locket-of-the-iron-solari.png"
   },
@@ -22886,7 +22886,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/hextech-rocketbelt.png"
   },
@@ -22907,7 +22907,7 @@
     "ARMOR_PEN"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/mortal-reminder.png"
   },
@@ -22927,7 +22927,7 @@
     "ANTI_HEAL"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/chempunk-chainsword.png"
   },
@@ -22947,7 +22947,7 @@
     "ANTI_HEAL"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/morellonomicon.png"
   },
@@ -22969,7 +22969,7 @@
     "ANTI_ATTACK_SPEED"
    ],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/thornmail.png"
   },
@@ -22990,7 +22990,7 @@
     "ANTI_ATTACK_SPEED"
    ],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/frozen-heart.png"
   },
@@ -23011,7 +23011,7 @@
     "ANTI_CRIT"
    ],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/randuins-omen.png"
   },
@@ -23031,7 +23031,7 @@
     "ANTI_AP_BURST"
    ],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/force-of-nature.png"
   },
@@ -23052,7 +23052,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/maw-of-malmortius.png"
   },
@@ -23072,7 +23072,7 @@
     "ANTI_AP_BURST"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/wits-end.png"
   },
@@ -23093,7 +23093,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/deaths-dance.jpeg"
   },
@@ -23114,7 +23114,7 @@
     "STASIS_SURVIVAL"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/guardian-angel.png"
   },
@@ -23134,7 +23134,7 @@
     "ARMOR_PEN"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/seryldas-grudge.png"
   },
@@ -23154,7 +23154,7 @@
     "ANTI_TANK_PCT_HP"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/liandrys-torment.png"
   },
@@ -23175,7 +23175,7 @@
     "MAGIC_PEN"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/archangels-staff.png"
   },
@@ -23195,7 +23195,7 @@
     "ARMOR_PEN"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/duskblade-of-draktharr.png"
   },
@@ -23215,7 +23215,7 @@
     "ARMOR_PEN"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/the-collector.png"
   },
@@ -23235,7 +23235,7 @@
     "ANTI_AD_ARMOR"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/iceborn-gauntlet.png"
   },
@@ -23253,7 +23253,7 @@
    "passiveDescTh": "เพิ่มพลังโจมตีตามมานาสูงสุด และเปลี่ยนเป็น Muramana สร้างโบนัสดาเมจกายภาพเมื่อเก็บสแต็กครบ",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/manamune.png"
   },
@@ -23274,7 +23274,7 @@
     "ANTI_AP_BURST"
    ],
    "damageAffinity": "HYBRID",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/zekes-convergence.png"
   },
@@ -23294,7 +23294,7 @@
     "ANTI_AD_ARMOR"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/titanic-hydra.png"
   },
@@ -23314,7 +23314,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/sundered-sky.png"
   },
@@ -23332,7 +23332,7 @@
    "passiveDescTh": "เพิ่ม Ability Haste ให้สกิล 1-3 และเพิ่มดาเมจสกิลสูงสุด 12% เมื่อต่อสู้ต่อเนื่อง",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/spear-of-shojin.png"
   },
@@ -23352,7 +23352,7 @@
     "MAGIC_PEN"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/oceanids-trident.png"
   },
@@ -23372,7 +23372,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/staff-of-flowing-waters.png"
   },
@@ -23390,7 +23390,7 @@
    "passiveDescTh": "สกิลสโลว์หรือหยุดศัตรูจะแปะเครื่องหมาย ให้เพื่อนร่วมทีมตีระเบิดทำดาเมจเวทเสริมและได้ความเร็วเคลื่อนที่",
    "counterTags": [],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/imperial-mandate.png"
   },
@@ -23411,7 +23411,7 @@
     "ANTI_TANK_PCT_HP"
    ],
    "damageAffinity": "HYBRID",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/terminus.png"
   },
@@ -23429,7 +23429,7 @@
    "passiveDescTh": "การยิงปกติจะปล่อยลูกศรเสริมโดนศัตรูใกล้เคียงอีก 2 เป้าหมาย พร้อมติดเอฟเฟกต์ On-Hit และคริติคอล",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/runaans-hurricane.webp"
   },
@@ -23450,7 +23450,7 @@
     "ARMOR_PEN"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/edge-of-night.png"
   },
@@ -23468,7 +23468,7 @@
    "passiveDescTh": "มอบ +12 AD หรือ +20 AP (ปรับสาย) และดูดเลือดทุกชนิด 5% เพิ่ม +0.5% ต่อการมีส่วนร่วมคิลสูงสุด 10% (อัปเกรดขั้น 3 เป็น Immortal Treads นาที 10:00+ ด้วย 1000g)",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/gluttonous-greaves.png"
   },
@@ -23490,7 +23490,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "ALL",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/armored-advance.png"
   },
@@ -23512,7 +23512,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "ALL",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/chainlaced-crushers.png"
   },
@@ -23532,7 +23532,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/gunmetal-greaves.png"
   },
@@ -23552,7 +23552,7 @@
     "MAGIC_PEN"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/spellslingers-shoes.png"
   },
@@ -23573,7 +23573,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/armorcrusher-boots.png"
   },
@@ -23593,7 +23593,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "ALL",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/crimson-lucidity.png"
   },
@@ -23611,7 +23611,7 @@
    "passiveDescTh": "รองเท้าขั้น 3 (ปลดล็อก 10:00+ อัปจาก Gluttonous Greaves +1000g): คงพลัง AD/AP และดูดเลือดสูงสุด 10% พร้อมพาสซีฟ: เลือดเกิน 50% ตีแรงขึ้น 5% / เลือดต่ำกว่า 50% รับฮีลและโล่แรงขึ้น +12%",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/immortal-treads.png"
   },
@@ -23629,7 +23629,7 @@
    "passiveDescTh": "ชิ้นส่วนความเร็วโจมตีต้นเกม ต่อยอดสู่ BoRK, Terminus หรือรองเท้าสายตีไว",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/dagger.png"
   },
@@ -23649,7 +23649,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/immortal-shieldbow.png"
   },
@@ -23667,7 +23667,7 @@
    "passiveDescTh": "ชาร์จยิงครบทำให้ศัตรูช้าลงทันทีและช่วยไคท์คุมระยะในเลน",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/stormrazor.png"
   },
@@ -23687,7 +23687,7 @@
     "ARMOR_PEN"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/serpents-fang.png"
   },
@@ -23705,7 +23705,7 @@
    "passiveDescTh": "ตีครบทุก 5 ครั้งทุบป้อมแรงมากและเสริมพลังมินเนี่ยนรถถัง เหมาะกับสาย Split-Push",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/hullbreaker.png"
   },
@@ -23725,7 +23725,7 @@
     "MAGIC_PEN"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/horizon-focus.png"
   },
@@ -23746,7 +23746,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/cosmic-drive.png"
   },
@@ -23766,7 +23766,7 @@
     "MAGIC_PEN"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/malignance.png"
   },
@@ -23787,7 +23787,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/banshees-veil.png"
   },
@@ -23805,7 +23805,7 @@
    "passiveDescTh": "ปล่อยคลื่นฟื้นฟูพลังชีวิตพันธมิตรรอบตัวเป็นระยะ พร้อมเพิ่มความแรงสกิลฮีลและโล่",
    "counterTags": [],
    "damageAffinity": "SUPPORT",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/redemption.png"
   },
@@ -23826,7 +23826,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/dead-mans-plate.png"
   },
@@ -23846,7 +23846,7 @@
     "ANTI_AP_BURST"
    ],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/abyssal-mask.png"
   },
@@ -23866,7 +23866,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/winters-approach.png"
   },
@@ -23887,7 +23887,7 @@
     "ANTI_AP_BURST"
    ],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/mantle-of-the-twelfth-hour.png"
   },
@@ -23907,7 +23907,7 @@
     "ANTI_AD_ARMOR"
    ],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/dawnshroud.png"
   },
@@ -23927,7 +23927,7 @@
     "ARMOR_PEN"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/yun-tal-wildarrows.png"
   },
@@ -23947,7 +23947,7 @@
     "ARMOR_PEN"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/hexoptics-c44.png"
   },
@@ -23967,7 +23967,7 @@
     "ARMOR_PEN"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/rapid-firecannon.png"
   },
@@ -23988,7 +23988,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "HYBRID",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/statikk-shiv.png"
   },
@@ -24008,7 +24008,7 @@
     "ARMOR_PEN"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/fiendhunter-bolts.png"
   },
@@ -24028,7 +24028,7 @@
     "ANTI_TANK_PCT_HP"
    ],
    "damageAffinity": "HYBRID",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/guinsoos-rageblade.png"
   },
@@ -24049,7 +24049,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "DEFENSE",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/kaenic-rookern.png"
   },
@@ -24069,7 +24069,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "SUPPORT",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/echoes-of-helia.png"
   },
@@ -24089,7 +24089,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "SUPPORT",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/diadem-of-songs.png"
   },
@@ -24109,7 +24109,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "SUPPORT",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/yordle-trap.png"
   },
@@ -24130,7 +24130,7 @@
     "BURST_SHIELD"
    ],
    "damageAffinity": "SUPPORT",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/mikaels-blessing.png"
   },
@@ -24150,7 +24150,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/stridebreaker.png"
   },
@@ -24170,7 +24170,7 @@
     "ANTI_TANK_PCT_HP"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/goredrinker.png"
   },
@@ -24190,7 +24190,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/items/galeforce.png"
   },
@@ -24208,7 +24208,7 @@
    "passiveDescTh": "Dealing damage with abilities causes enemies to burn for 20 + 2% magic damage per second for 3 seconds. Deal 40 plus 2% magic damage every second to monsters.",
    "counterTags": [],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/blackfire-torch.webp"
   },
@@ -24228,7 +24228,7 @@
     "MAGIC_PEN"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/bloodletters-curse.webp"
   },
@@ -24248,7 +24248,7 @@
     "MAGIC_PEN"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/cryptbloom.webp"
   },
@@ -24266,7 +24266,7 @@
    "passiveDescTh": "After using an ability, your next attack deals (75% base + 10% ) bonus magic damage and heals you for 10% + 3% bonus Health . After a brief delay, apply on-hits to the target 1 additional time. (1.5s Cooldown) Deals reduced damage to structures.",
    "counterTags": [],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/dusk-and-dawn.webp"
   },
@@ -24284,7 +24284,7 @@
    "passiveDescTh": "Gain +20 Ability Haste for your ultimate ability.",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/experimental-hexplate.webp"
   },
@@ -24302,7 +24302,7 @@
    "passiveDescTh": "While in combat, deal magic damage equal to 20–30 plus 1% of bonus per second for 5 seconds to nearby enemies. Deals 125% damage against monsters and 200% damage against minions.",
    "counterTags": [],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/hollow-radiance.webp"
   },
@@ -24322,7 +24322,7 @@
     "ANTI_AD_ARMOR"
    ],
    "damageAffinity": "SUPPORT",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/knights-vow.webp"
   },
@@ -24340,7 +24340,7 @@
    "passiveDescTh": "+4% Move Speed.",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/kraken-slayer.webp"
   },
@@ -24360,7 +24360,7 @@
     "ARMOR_PEN"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/lord-dominiks-regard.webp"
   },
@@ -24381,7 +24381,7 @@
     "TENACITY"
    ],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/mercurial-scimitar.webp"
   },
@@ -24399,7 +24399,7 @@
    "passiveDescTh": "Gain Attack Damage equal to 2.5% of your bonus Health.",
    "counterTags": [],
    "damageAffinity": "AD",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/overlords-bloodmail.webp"
   },
@@ -24420,7 +24420,7 @@
     "ANTI_AP_BURST"
    ],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/radiant-virtue.webp"
   },
@@ -24441,7 +24441,7 @@
     "ANTI_AD_ARMOR"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": ""
   },
@@ -24462,7 +24462,7 @@
     "ENGAGE_MOBILITY"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/stormsurge.webp"
   },
@@ -24480,7 +24480,7 @@
    "passiveDescTh": "Every 4 seconds while in combat with a champion, deal 3% of your max Health as magic damage to nearby champions and heal for 250% of the damage dealt. Anguish is unaffected by Item Ability Haste.",
    "counterTags": [],
    "damageAffinity": "TANK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/unending-despair.webp"
   },
@@ -24500,7 +24500,7 @@
     "MAGIC_PEN"
    ],
    "damageAffinity": "AP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": "https://wrtruemeta.com/items/void-staff.webp"
   },
@@ -24518,7 +24518,7 @@
    "passiveDescTh": "Gain bonus Heal and Shield Power equal to 0.25% of max Mana and refund 25% of Mana spent.",
    "counterTags": [],
    "damageAffinity": "SUPPORT",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CUSTOM_USER_PACK",
    "iconUrl": ""
   }
@@ -24531,7 +24531,7 @@
    "slotType": "KEYSTONE",
    "descEn": "Gain stacks by damaging enemy champions. At maximum stacks, gain bonus damage and healing.",
    "descTh": "โจมตีหรือใช้สกิลเก็บสแตคเพิ่ม Adaptive Force และดูดเลือดเวท/กายภาพเมื่อเต็ม 6 สแตค",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/conqueror.png",
    "tree": "PRECISION"
@@ -24543,7 +24543,7 @@
    "slotType": "KEYSTONE",
    "descEn": "Attacking champions stacks Attack Speed. At full stacks, attacks fire adaptive-damage bullets that scale with bonus Attack...",
    "descTh": "โจมตีแชมเปี้ยนเพื่อเพิ่มความเร็วโจมตีสะสมและปลดขีดจำกัดความเร็วโจมตีเมื่อเต็มสแตค",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/lethal_tempo.png",
    "tree": "PRECISION"
@@ -24555,7 +24555,7 @@
    "slotType": "KEYSTONE",
    "descEn": "Moving and attacking builds Energy. At 100 stacks, your next attack heals you and grants movement speed.",
    "descTh": "เคลื่อนที่และโจมตีเพื่อชาร์จพลังงาน ฮีลเลือด ฟื้นฟูมานา/พลังงาน และวิ่งไวชั่วคราว",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/fleet_footwork.png",
    "tree": "PRECISION"
@@ -24567,7 +24567,7 @@
    "slotType": "KEYSTONE",
    "descEn": "Build pressure in combat to enhance your burst and follow-up damage during trades.",
    "descTh": "โจมตีปกติใส่ศัตรู 3 ครั้งสร้างโบนัสดาเมจจริงและทำให้เป้าหมายเปราะบางรับดาเมจแรงขึ้น",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/empowerment.png",
    "tree": "PRECISION"
@@ -24579,7 +24579,7 @@
    "slotType": "KEYSTONE",
    "descEn": "Deal bonus damage after hitting an enemy champion with 3 separate attacks or abilities.",
    "descTh": "โจมตีหรือใช้สกิลโดนแชมเปี้ยน 3 ครั้งใน 3 วินาทีเรียกสายฟ้าฟาดดาเมจเบิร์สสูง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/electrocute.png",
    "tree": "DOMINATION"
@@ -24591,7 +24591,7 @@
    "slotType": "KEYSTONE",
    "descEn": "Damaging low-health champions harvests a soul and empowers your next harvest proc.",
    "descTh": "ทำดาเมจใส่ศัตรูที่เลือดต่ำกว่า 50% เพื่อดูด Soul และเพิ่มดาเมจปะทุสะสมถาวรตลอดเกม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/dark_harvest.png",
    "tree": "DOMINATION"
@@ -24603,7 +24603,7 @@
    "slotType": "KEYSTONE",
    "descEn": "Damaging a champion with an ability calls down a comet, dealing bonus damage.",
    "descTh": "ใช้สกิลโดนแชมเปี้ยนจะปล่อยดาวตกใส่ตำแหน่งเป้าหมาย และลดคูลดาวน์เมื่อโดนสกิลซ้ำ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/arcane_comet.png",
    "tree": "SORCERY"
@@ -24615,7 +24615,7 @@
    "slotType": "KEYSTONE",
    "descEn": "Hitting an enemy champion with 3 separate attacks or abilities grants movement speed and slow resistance.",
    "descTh": "โจมตีหรือสกิลโดนแชมเปี้ยน 3 ครั้ง ได้ความเร็วเคลื่อนที่ ต้านสโลว์ และเร่งคูลดาวน์สกิล",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/phase_rush.png",
    "tree": "SORCERY"
@@ -24627,7 +24627,7 @@
    "slotType": "KEYSTONE",
    "descEn": "Your attacks and abilities send Aery to a target, dealing damage to enemies or shielding allies.",
    "descTh": "ส่ง Aery ไปทำดาเมจศัตรูเมื่อตอด หรือกางโล่ให้เพื่อนร่วมทีมเมื่อฮีล/บัฟ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/aery.png",
    "tree": "SORCERY"
@@ -24639,7 +24639,7 @@
    "slotType": "KEYSTONE",
    "descEn": "Deal bonus damage for the first 3 seconds of combat with champions and gain gold.",
    "descTh": "เปิดดาเมจก่อนศัตรูเพื่อทำโบนัสดาเมจจริง +7% และรับโบนัสทองจากการต่อสู้ 3 วินาที",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/first_strike.png",
    "tree": "SORCERY"
@@ -24651,7 +24651,7 @@
    "slotType": "KEYSTONE",
    "descEn": "Every 4 seconds in combat, your next attack against a champion deals bonus damage and heals you.",
    "descTh": "อยู่ในคอมแบต 3 วินาที แล้วตีทำโบนัสดาเมจเวท ฮีลตัวเอง และเพิ่มพลังชีวิตสูงสุดถาวร",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/grasp_of_the_undying.png",
    "tree": "RESOLVE"
@@ -24663,7 +24663,7 @@
    "slotType": "KEYSTONE",
    "descEn": "Protect nearby allies with a reactive shield and movement burst when they are threatened.",
    "descTh": "กางโล่ป้องกันและเร่งความเร็วเคลื่อนที่ให้ตัวเองและเพื่อนใกล้ตัวเมื่ออีกฝ่ายโดนเบิร์ส",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/guardian.png",
    "tree": "RESOLVE"
@@ -24675,7 +24675,7 @@
    "slotType": "KEYSTONE",
    "descEn": "Immobilizing an enemy champion creates icy beams and a frozen zone that slows enemies inside.",
    "descTh": "หยุดการเคลื่อนไหวแชมเปี้ยนศัตรูเพื่อสร้างลำแสงน้ำแข็งและเขตพื้นเย็นสโลว์ศัตรูรอบข้าง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/ice_overlord.png",
    "tree": "RESOLVE"
@@ -24687,7 +24687,7 @@
    "slotType": "MINOR_1",
    "descEn": "Deal bonus true damage to movement-impaired enemies.",
    "descTh": "สร้างโบนัสดาเมจจริงเพิ่มเมื่อโจมตีศัตรูที่ติดสโลว์หรือโดน CC หยุดการเคลื่อนที่",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/cheap_shot.png",
    "tree": "DOMINATION"
@@ -24699,7 +24699,7 @@
    "slotType": "MINOR_1",
    "descEn": "Periodically empower your next attack to deal bonus adaptive damage.",
    "descTh": "ทุก ๆ ช่วงเวลา การตีปกติหรือสกิลครั้งแรกใส่แชมเปี้ยนจะทำโบนัสดาเมจแบบปรับตามค่าสถานะ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/empowered_attack.png",
    "tree": "DOMINATION"
@@ -24711,7 +24711,7 @@
    "slotType": "MINOR_1",
    "descEn": "Deal bonus true damage after using mobility or exiting stealth.",
    "descTh": "หลังพุ่ง วาร์ป หรือออกจากล่องหน ได้เจาะเกราะและเจาะต้านเวทชั่วคราว",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/sudden_impact.png",
    "tree": "DOMINATION"
@@ -24723,7 +24723,7 @@
    "slotType": "MINOR_2",
    "descEn": "Reward chained attacks and abilities on the same target with stronger combo pressure.",
    "descTh": "โจมตีหรือใช้สกิลต่อเนื่องใส่แชมเปี้ยนตัวเดิมเพื่อเสริมแรงระเบิดคอมโบ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/chain_assault.png",
    "tree": "DOMINATION"
@@ -24735,7 +24735,7 @@
    "slotType": "MINOR_2",
    "descEn": "Champion takedowns after damaging an enemy grant a temporary burst of adaptive force.",
    "descTh": "ได้สแตค Adaptive Force ชั่วคราวเมื่อมีส่วนร่วมโค่นล้มแชมเปี้ยนศัตรู",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/hubris.png",
    "tree": "DOMINATION"
@@ -24747,7 +24747,7 @@
    "slotType": "MINOR_2",
    "descEn": "Strengthen your damage output when brawling aggressively at close range.",
    "descTh": "เพิ่มดาเมจเมื่อปะทะบวกกับแชมเปี้ยนศัตรูในระยะประชิดอย่างดุดัน",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/tyrant.png",
    "tree": "DOMINATION"
@@ -24759,7 +24759,7 @@
    "slotType": "MINOR_3",
    "descEn": "Gain adaptive force by collecting takedown stacks from enemy champions and epic monsters.",
    "descTh": "เก็บสแตคเพิ่ม AD/AP ถาวรทุกครั้งที่มีส่วนร่วมสังหารแชมเปี้ยนศัตรู",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/eyeball_collector.png",
    "tree": "DOMINATION"
@@ -24771,7 +24771,7 @@
    "slotType": "MINOR_3",
    "descEn": "Gain out-of-combat movement speed, then stack more through champion and epic monster takedowns.",
    "descTh": "เพิ่มความเร็วเคลื่อนที่นอกการต่อสู้ และสะสมเพิ่มเมื่อสังหารแชมเปี้ยน/มอนสเตอร์ใหญ่",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/relentless_hunter.png",
    "tree": "DOMINATION"
@@ -24783,7 +24783,7 @@
    "slotType": "MINOR_3",
    "descEn": "Takedowns on enemy wards spawn a Zombie Ward and grant adaptive power stacks.",
    "descTh": "ทำลายวอร์ดศัตรูเพื่อเสกวอร์ดซอมบี้และรับโบนัส AD/AP สะสมถาวร",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/zombie_ward.png",
    "tree": "DOMINATION"
@@ -24795,7 +24795,7 @@
    "slotType": "MINOR_1",
    "descEn": "While in combat with an enemy champion, gain stacking basic ability damage amplification.",
    "descTh": "ขณะต่อสู้กับแชมเปี้ยน สะสมเปอร์เซ็นต์เพิ่มความแรงสกิลพื้นฐานขึ้นเรื่อย ๆ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/battle_zeal.png",
    "tree": "PRECISION"
@@ -24807,7 +24807,7 @@
    "slotType": "MINOR_1",
    "descEn": "Attacks deal bonus adaptive damage to enemy champions.",
    "descTh": "เพิ่มโบนัสดาเมจกายภาพ/เวทแบบปรับตามสายบนการโจมตีปกติใส่แชมเปี้ยน",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/brutal.png",
    "tree": "PRECISION"
@@ -24819,7 +24819,7 @@
    "slotType": "MINOR_1",
    "descEn": "Champion takedowns restore missing health, max mana or energy, and grant movement speed.",
    "descTh": "หลังสังหารหรือช่วยเหลือ ฟื้นฟูพลังชีวิตตามเลือดที่หายไปและทำดาเมจใส่ศัตรูเลือดน้อยแรงขึ้น",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/triumph.png",
    "tree": "PRECISION"
@@ -24831,7 +24831,7 @@
    "slotType": "MINOR_2",
    "descEn": "Deal bonus damage to low-health enemies.",
    "descTh": "ทำดาเมจใส่แชมเปี้ยนที่พลังชีวิตต่ำกว่า 40% แรงขึ้น +8%",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/coup_de_grace.png",
    "tree": "PRECISION"
@@ -24843,7 +24843,7 @@
    "slotType": "MINOR_2",
    "descEn": "You deal bonus adaptive damage (except true damage) to enemy champions above 60% health.",
    "descTh": "สร้างโบนัสดาเมจเพิ่มสูงขึ้นใส่แชมเปี้ยนศัตรูที่มีพลังชีวิตสูงสุดมากกว่าคุณ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/cut_down.png",
    "tree": "PRECISION"
@@ -24855,7 +24855,7 @@
    "slotType": "MINOR_2",
    "descEn": "Deal more damage to champions while you are low on health.",
    "descTh": "ยิ่งพลังชีวิตตัวเองเหลือน้อย ยิ่งสร้างโบนัสดาเมจใส่ศัตรูแรงขึ้นสูงสุด +11%",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/last_stand.png",
    "tree": "PRECISION"
@@ -24867,7 +24867,7 @@
    "slotType": "MINOR_3",
    "descEn": "Alacrity in Wild Rift: Gain permanent attack speed by taking down champions, monsters, and minions.",
    "descTh": "ฟาร์มและโค่นศัตรูเพื่อสะสมความเร็วโจมตีถาวรสูงสุด +20%",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/legend_alacrity.png",
    "tree": "PRECISION"
@@ -24879,7 +24879,7 @@
    "slotType": "MINOR_3",
    "descEn": "Bloodline in Wild Rift: Gain permanent omnivamp by taking down champions, monsters, and minions.",
    "descTh": "ฟาร์มและโค่นศัตรูเพื่อสะสมค่า Omnivamp ดูดเลือดถาวร",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/legend_bloodline.png",
    "tree": "PRECISION"
@@ -24891,7 +24891,7 @@
    "slotType": "MINOR_3",
    "descEn": "Haste in Wild Rift: Gain up to 15 Ability Haste through champion takedowns and monster or minion kills.",
    "descTh": "ฟาร์มและโค่นศัตรูเพื่อสะสม Ability Haste สูงสุด +15 ถาวร",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/legend_haste.png",
    "tree": "PRECISION"
@@ -24903,7 +24903,7 @@
    "slotType": "MINOR_1",
    "descEn": "Immobilizing enemy champions grants a defensive shield for frontline engages.",
    "descTh": "เมื่อหยุดการเคลื่อนที่แชมเปี้ยนศัตรู (CC) จะได้โล่ป้องกันชั่วคราวตาม Max HP",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/courage_of_the_colossus.png",
    "tree": "RESOLVE"
@@ -24915,7 +24915,7 @@
    "slotType": "MINOR_1",
    "descEn": "Three basic attacks against a turret trigger bonus physical damage that scales with your maximum Health.",
    "descTh": "ชาร์จพลังงานใกล้ป้อมศัตรูเพื่อฟาดโบนัสดาเมจใส่ป้อมตามพลังชีวิตสูงสุด",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/demolish.png",
    "tree": "RESOLVE"
@@ -24927,7 +24927,7 @@
    "slotType": "MINOR_1",
    "descEn": "Damaging enemy champions heals you and the lowest-health nearby ally after a short cooldown.",
    "descTh": "ติดสัญลักษณ์เมื่อสโลว์/CC ศัตรู เพื่อให้ตัวเองและเพื่อนร่วมทีมที่ตีศัตรูนั้นฮีลเลือด",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/font_of_life.png",
    "tree": "RESOLVE"
@@ -24939,7 +24939,7 @@
    "slotType": "MINOR_1",
    "descEn": "Gain bonus armor and magic resist, increasing further when surrounded by enemies.",
    "descTh": "เพิ่มเกราะและต้านเวทพื้นฐาน และเพิ่มขึ้นอีกเมื่อถูกรุมใกล้ศัตรูหลายตัว",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/unshakeable.png",
    "tree": "RESOLVE"
@@ -24951,7 +24951,7 @@
    "slotType": "MINOR_2",
    "descEn": "After taking damage from a champion, the next 3 instances of champion damage are reduced.",
    "descTh": "ลดดาเมจจากคอมโบ 3 ฮิตถัดไปของศัตรู ช่วยกันตัวเบิร์สและล้วง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/bone_plating.png",
    "tree": "RESOLVE"
@@ -24963,7 +24963,7 @@
    "slotType": "MINOR_2",
    "descEn": "When incoming magic damage would drop you low, gain a protective magic shield.",
    "descTh": "สร้างโล่กันดาเมจชั่วคราวอัตโนมัติเมื่อพลังชีวิตลดลงต่ำกว่า 35%",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/nullifying_orb.png",
    "tree": "RESOLVE"
@@ -24975,7 +24975,7 @@
    "slotType": "MINOR_2",
    "descEn": "After taking damage from a champion, regenerate health over time.",
    "descTh": "ฟื้นฟูเลือดต่อเนื่องเป็นเวลา 5 วินาทีหลังโดนแชมเปี้ยนศัตรูตอด",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/second_wind.png",
    "tree": "RESOLVE"
@@ -24987,7 +24987,7 @@
    "slotType": "MINOR_3",
    "descEn": "Gain permanent maximum health when nearby minions or monsters die.",
    "descTh": "ดูดซับสแตคเพิ่ม Max HP ถาวรเมื่อมินเนี่ยนหรือมอนสเตอร์ตายใกล้ตัว",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/overgrowth.png",
    "tree": "RESOLVE"
@@ -24999,7 +24999,7 @@
    "slotType": "MINOR_3",
    "descEn": "Gain tenacity and bonus defenses while immobilized.",
    "descTh": "ได้ Tenacity ลดเวลาติด CC และเพิ่มเกราะ/ต้านเวททันทีเมื่อโดน CC",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/perseverance.png",
    "tree": "RESOLVE"
@@ -25011,7 +25011,7 @@
    "slotType": "MINOR_3",
    "descEn": "Healing and shielding are stronger, especially on low-health targets.",
    "descTh": "เสริมพลังการฮีลและโล่ที่มอบให้ตัวเองและเพื่อนร่วมทีมให้แรงขึ้น",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/revitalize.png",
    "tree": "RESOLVE"
@@ -25023,7 +25023,7 @@
    "slotType": "MINOR_1",
    "descEn": "Empower your spell-focused burst with extra damage and scaling for ability-heavy champions.",
    "descTh": "เสริมพลังสกิลและอัลติเมตให้แรงขึ้นและลดคูลดาวน์เมื่อมีส่วนร่วมโค่นศัตรู",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/axiom_arcanist.png",
    "tree": "SORCERY"
@@ -25035,7 +25035,7 @@
    "slotType": "MINOR_1",
    "descEn": "Destroying plants grants gold and empowers Honeyfruit, Scryer's Bloom, and Blast Cones.",
    "descTh": "ทำลายผลไม้ในป่าเพื่อรับโบนัสทองและเพิ่มพลังฮีล/เอฟเฟกต์ของ Honeyfruit",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/botanist.png",
    "tree": "SORCERY"
@@ -25047,7 +25047,7 @@
    "slotType": "MINOR_1",
    "descEn": "While Flash is on cooldown, it is replaced by Hexflash.",
    "descTh": "เปลี่ยนช่อง Flash เป็น Hexflash ชาร์จพุ่งข้ามกำแพงได้ขณะ Flash กำลังติดคูลดาวน์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/hextech_flashtraption.png",
    "tree": "SORCERY"
@@ -25059,7 +25059,7 @@
    "slotType": "MINOR_1",
    "descEn": "Hitting an enemy champion with an ability permanently increases your maximum mana.",
    "descTh": "ใช้สกิลโดนแชมเปี้ยนเพื่อเพิ่ม Max Mana ถาวรและช่วยฟื้นฟูมานา",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/manaflow_band.png",
    "tree": "SORCERY"
@@ -25071,7 +25071,7 @@
    "slotType": "MINOR_2",
    "descEn": "While above 70% health, gain bonus adaptive force.",
    "descTh": "เมื่อมีพลังชีวิตเกิน 70% จะได้รับโบนัส Adaptive Force เพิ่มพลังโจมตี/เวท",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/absolute_focus.png",
    "tree": "SORCERY"
@@ -25083,7 +25083,7 @@
    "slotType": "MINOR_2",
    "descEn": "Gain bonus movement speed and enhance other movement speed effects.",
    "descTh": "เพิ่มความเร็วเคลื่อนที่พื้นฐานและเสริมประสิทธิภาพของบัฟวิ่งไวทั้งหมด",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/celerity.png",
    "tree": "SORCERY"
@@ -25095,7 +25095,7 @@
    "slotType": "MINOR_2",
    "descEn": "Gain ability haste, then reduce a basic ability's cooldown after it hits at level 9.",
    "descTh": "เพิ่ม Ability Haste ตามเลเวล และลดคูลดาวน์สกิลพื้นฐานเมื่อโค่นศัตรูได้ที่ Lv 11",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/transcendence.png",
    "tree": "SORCERY"
@@ -25107,7 +25107,7 @@
    "slotType": "MINOR_3",
    "descEn": "Gain increasing adaptive force every few minutes as the game goes on.",
    "descTh": "รับโบนัส AD/AP สะสมเพิ่มขึ้นเรื่อย ๆ ทุก 3 นาทีตลอดเกม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/gathering_storm.png",
    "tree": "SORCERY"
@@ -25119,7 +25119,7 @@
    "slotType": "MINOR_3",
    "descEn": "Plants hit by you or allies drop seeds that can replace your trinket temporarily.",
    "descTh": "เก็บเมล็ดผลไม้ในป่ามาปลูกในจุดที่ต้องการเพื่อฮีล เปิดแมป หรือกระโดดข้ามกำแพง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/ixtali_seedjar.png",
    "tree": "SORCERY"
@@ -25131,7 +25131,7 @@
    "slotType": "MINOR_3",
    "descEn": "After casting a summoner spell, gain movement speed and slow resistance.",
    "descTh": "หลังกด Summoner Spell จะวิ่งเร็วขึ้นและเดินทะลุมินเนี่ยนได้ชั่วคราว",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/nimbus_cloak.png",
    "tree": "SORCERY"
@@ -25143,7 +25143,7 @@
    "slotType": "MINOR_3",
    "descEn": "Your next ability hit sets champions ablaze, dealing bonus magic damage.",
    "descTh": "สกิลโดนแชมเปี้ยนศัตรูจะเผาทำโบนัสดาเมจเวทเพิ่มเติมทุก 8 วินาที",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftguides.com/assets/Runes/scorch.png",
    "tree": "SORCERY"
@@ -25156,7 +25156,7 @@
    "nameTh": "Flash",
    "descEn": "Instant blink for outplays, engages, and escapes.",
    "descTh": "วาร์ประยะสั้นทันที ใช้เปิดไฟต์ ไล่คิล หรือหนีสกิลสำคัญ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftfire.com/images/summoners/flash.png",
    "cooldownNote": "150s"
@@ -25167,7 +25167,7 @@
    "nameTh": "Ignite",
    "descEn": "True damage burn + Grievous Wounds anti-heal for lane kill pressure.",
    "descTh": "เผาทรูดาเมจ + ตัดฮีลศัตรู ช่วยปิดคิลช่วงเลน",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftfire.com/images/summoners/ignite.png",
    "cooldownNote": "90s"
@@ -25178,7 +25178,7 @@
    "nameTh": "Smite",
    "descEn": "Mandatory jungle spell for camp clear and Dragon/Baron steals.",
    "descTh": "สกิลบังคับสำหรับสายป่า ใช้ฟาร์มและปิดมังกร/บารอน",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftfire.com/images/summoners/smite.png",
    "cooldownNote": "10s / 45s"
@@ -25189,7 +25189,7 @@
    "nameTh": "Exhaust",
    "descEn": "Slashes an enemy's damage by 40% and slows them—counters burst divers.",
    "descTh": "สโลว์และลดดาเมจศัตรูลง 40% แก้ทางแอสซาซินและตัวล้วงได้อย่างดีเยี่ยม",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftfire.com/images/summoners/exhaust.png",
    "cooldownNote": "100s"
@@ -25200,7 +25200,7 @@
    "nameTh": "Barrier",
    "descEn": "Personal burst shield to survive assassin combos or lane all-ins.",
    "descTh": "กางโล่ส่วนตัวทันที ช่วยรอดจากคอมโบเบิร์ส",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftfire.com/images/summoners/barrier.png",
    "cooldownNote": "120s"
@@ -25211,7 +25211,7 @@
    "nameTh": "Heal",
    "descEn": "Restores HP and boosts move speed for you and a Dragon Lane ally.",
    "descTh": "ฮีลและวิ่งไวให้ตัวเองกับเพื่อน 1 คน นิยมใน Dragon Lane",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftfire.com/images/summoners/heal.png",
    "cooldownNote": "120s"
@@ -25222,7 +25222,7 @@
    "nameTh": "Ghost",
    "descEn": "Sustained speed burst for juggernauts and hyper-carries to kite or chase.",
    "descTh": "วิ่งไวต่อเนื่องทะลุครีป เหมาะกับไฟต์เตอร์สายไล่ตีและแครี่สายไคท์",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES",
    "iconUrl": "https://www.wildriftfire.com/images/summoners/ghost.png",
    "cooldownNote": "90s"
@@ -25241,7 +25241,7 @@
    "tipTh": "ตอด 1 ขัด Passive ของ Garen และเก็บ 3 ไว้ดึงตอนเขาจะวิ่งหนี",
    "keySpikeEn": "Level 1 & Level 5",
    "keySpikeTh": "เลเวล 1 และ 5",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25256,7 +25256,7 @@
    "tipTh": "หลอกให้ Fiora ใช้ 2 ก่อนค่อยกด 3 ยืนชิดกำแพงซ่อนจุดอ่อนและออกตัดฮีล",
    "keySpikeEn": "Pre-2 items",
    "keySpikeTh": "ก่อนไอเทม 2 ชิ้น",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25271,7 +25271,7 @@
    "tipTh": "โซนกดดันตั้งแต่ต้นเกม เพราะเจาะเกราะจาก 3 และทรูดาเมจ 4 ทะลุเกราะได้",
    "keySpikeEn": "Level 3+",
    "keySpikeTh": "เลเวล 3 ขึ้นไป",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25286,7 +25286,7 @@
    "tipTh": "เก็บกำแพงลม 2 ไว้บล็อก 1 ของ Lux เท่านั้น แล้วพุ่ง 3 ผ่านครีปกดดัน",
    "keySpikeEn": "Level 3 & BotRK",
    "keySpikeTh": "เลเวล 3 และ BotRK",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25301,7 +25301,7 @@
    "tipTh": "รีบออก QSS Enchant ไว้ล้าง Taunt และห้ามตี Rammus ตอนเปิด 2",
    "keySpikeEn": "QSS + Wit's End / Mortal Reminder",
    "keySpikeTh": "หลังมี QSS + เจาะเกราะ",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25316,7 +25316,7 @@
    "tipTh": "กดดัน Zed ช่วงเลเวล 1-2 และกาง 2 บล็อกดาวกระจายตอนโดน 4",
    "keySpikeEn": "Level 1-2 & Stasis/Steelcaps",
    "keySpikeTh": "เลเวล 1-2 และ Steelcaps",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25331,7 +25331,7 @@
    "tipTh": "ออก Stasis Enchant ทันทีที่เข้ากลางเกม และวางกับดัก 3 หลังตัวเองตอนเขา 4",
    "keySpikeEn": "Stasis Enchant",
    "keySpikeTh": "ทันทีที่ได้ Stasis",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25346,7 +25346,7 @@
    "tipTh": "ใช้ปืนจรวดเก็บครีปจากระยะไกล อย่าแลกใกล้ๆ รอเก่งแซงช่วง 3 ชิ้น",
    "keySpikeEn": "3 Items",
    "keySpikeTh": "ไอเทม 3 ชิ้น",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25361,7 +25361,7 @@
    "tipTh": "อัลติ Malphite ที่ขโมยมาสเกล AP แรงมหาศาล แถมคุณฮีลสู้ในเลนได้สบาย",
    "keySpikeEn": "Level 5",
    "keySpikeTh": "เลเวล 5",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25376,7 +25376,7 @@
    "tipTh": "ออก Morellonomicon ต้นเกมเพื่อตัดฮีล Aatrox และพุ่งประชิดหลบปลายดาบ 1",
    "keySpikeEn": "Morellonomicon + Lich Bane",
    "keySpikeTh": "Morellonomicon",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25391,7 +25391,7 @@
    "tipTh": "เปิดใส่ Soraka ตรงๆ พร้อม Ignite ตั้งแต่เลเวล 2-3 เธอไม่มีสกิลหนี",
    "keySpikeEn": "Level 2 & 3",
    "keySpikeTh": "เลเวล 2 และ 3",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25406,7 +25406,7 @@
    "tipTh": "รอให้ Braum ใช้โล่ 3 ไปก่อน หรือเปิดจังหวะที่อีกฝั่งแยกกัน",
    "keySpikeEn": "Level 5 roam",
    "keySpikeTh": "เลเวล 5 เดินแก๊ง",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25421,7 +25421,7 @@
    "tipTh": "True Damage จากจุดอ่อนละลาย Mundo ได้แม้เลือดเยอะ แค่เสริมตัดฮีลตอนเข้ากลางเกม",
    "keySpikeEn": "Level 5 & Divine Sunderer",
    "keySpikeTh": "เลเวล 5",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25436,7 +25436,7 @@
    "tipTh": "เข้าบุกป่า Evelynn ก่อนเลเวล 5 และใช้สกิล 3 เปิดเผยตัวล่องหน",
    "keySpikeEn": "Level 2-4",
    "keySpikeTh": "เลเวล 2-4",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25451,7 +25451,7 @@
    "tipTh": "ทันทีที่ Zed โผล่จากอัลติหลังแครี่ กด 2 เสก + 4 งัดทันที เขาจะทำดาเมจไม่ได้เลย",
    "keySpikeEn": "Level 5",
    "keySpikeTh": "เลเวล 5",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25466,7 +25466,7 @@
    "tipTh": "ห้ามพุ่ง 1 เปิดก่อน ให้กด 4 ล็อกเป้า Kalista แล้วค่อยต่อ 1 การันตีโดน 100%",
    "keySpikeEn": "Level 5",
    "keySpikeTh": "เลเวล 5",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25481,7 +25481,7 @@
    "tipTh": "พุ่ง Passive เข้าวงใน 1 เพื่อไม่ให้ Darius ฮีล แล้วถอยออกก่อนครบ 5 สแต็ก",
    "keySpikeEn": "Level 5 & Eclipse",
    "keySpikeTh": "เลเวล 5 และ Eclipse",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "OFFICIAL_PATCH_NOTES"
   },
   {
@@ -25496,7 +25496,7 @@
    "tipTh": "ออก Black Cleaver หรือ QSS และรอให้ 2 ของ Rammus หมดก่อนค่อยฟันต่อ",
    "keySpikeEn": "Black Cleaver + QSS",
    "keySpikeTh": "Black Cleaver",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25511,7 +25511,7 @@
    "tipTh": "ใช้ 2 ตอดครีปจากไกล เก็บสแต็ก 1 ให้ไว และเก็บ 3 ไว้บินข้ามกำแพงหนี",
    "keySpikeEn": "125 & 225 Stacks",
    "keySpikeTh": "125 และ 225 สแต็ก",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25526,7 +25526,7 @@
    "tipTh": "หลังเลเวล 5 เมื่อ Leona พุ่งเข้ามากด 4 ดูดเลือดสวนพร้อม 3 จับดึงและ 1 ระยะประชิด",
    "keySpikeEn": "Level 5 & Rod of Ages",
    "keySpikeTh": "เลเวล 5",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25541,7 +25541,7 @@
    "tipTh": "ปา 1 สวนแนวพุ่ง 3 ของ Leona เพื่อขัดกลางอากาศก่อนถึงตัวแครี่",
    "keySpikeEn": "Level 1 & Level 5",
    "keySpikeTh": "เลเวล 1 และ 5",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   },
   {
@@ -25556,80 +25556,110 @@
    "tipTh": "ใช้ 3 หรือ 2 ตีเกราะกัน CC ออกก่อน แล้วเผา % เลือดด้วย Liandry + Passive",
    "keySpikeEn": "Liandry's Torment",
    "keySpikeTh": "หลังได้ Liandry's",
-   "patchVersion": "7.3g",
+   "patchVersion": "7.3h",
    "sourceType": "CURATED_META_ESTIMATE"
   }
  ],
  "patchNotes": [
   {
-   "version": "7.3g",
-   "releaseDate": "2026-11-25",
-   "headlineEn": "Patch 7.3g: Vayne, Irelia, Garen & Sylas buffs, Smolder nerf, late-game marksman tuning",
-   "headlineTh": "แพตช์ 7.3g: บัฟ Vayne, Irelia, Garen, Sylas • เนิร์ฟ Smolder • ลดพลังสายยิงช่วงท้ายเกม",
-   "summaryEn": "Vayne and Irelia regain dueling power, Garen scales better with AD, Smolder's W/E cooldowns rise, and attack-speed boots, Guinsoo's, Ardent Censer and Harmonic Echo are toned down. Absolute Focus is weaker. Tiers, builds, counters and portraits from WrTrueMeta (wrtruemeta.com); win/pick/ban from lolm.qq.com CN Diamond+.",
-   "summaryTh": "Vayne และ Irelia แรงขึ้นในไฟต์ตัวต่อตัว Garen สเกลกับ AD ดีขึ้น Smolder คูลดาวน์ W/E นานขึ้น รองเท้าตีไว Guinsoo Ardent Censer และ Harmonic Echo ถูกลดพลัง รูน Absolute Focus อ่อนลง ข้อมูลเทียร์ บิลด์ เคาน์เตอร์ และไอคอนจาก WrTrueMeta (wrtruemeta.com) อัตราชนะ/เลือก/แบนจาก lolm.qq.com (เซิร์ฟเวอร์จีน Diamond+)",
-   "sourceLabel": "Official Wild Rift Patch 7.3g Notes (https://wildrift.leagueoflegends.com/th-th/news/game-updates/wild-rift-patch-notes-7-3g) + WrTrueMeta",
+   "version": "7.3h",
+   "releaseDate": "2026-12-09",
+   "headlineEn": "Patch 7.3h: Tryndamere, Fizz, Lulu, Rek'Sai buffs; Hwei, Vladimir, Nocturne & Teleport nerfs",
+   "headlineTh": "แพตช์ 7.3h: บัฟ Tryndamere, Fizz, Lulu, Rek'Sai • เนิร์ฟ Hwei, Vladimir, Nocturne และ Teleport",
+   "summaryEn": "Tryndamere, Fizz, Viego, Lulu, Yunara, Nasus and Rek'Sai receive buffs, Tristana trades late-game AD growth for attack range, while Hwei, Vladimir, Nocturne and Teleport are toned down. Blade of the Ruined King is buffed for melee, Fated Ashes is cheaper with less AP, and bounty thresholds are raised. Tiers, builds, counters and portraits from WrTrueMeta (wrtruemeta.com); win/pick/ban from lolm.qq.com CN Diamond+.",
+   "summaryTh": "บัฟ Tryndamere, Fizz, Viego, Lulu, Yunara, Nasus และ Rek'Sai ปรับ Tristana เพิ่มระยะตีแลก AD ต่อเลเวล เนิร์ฟ Hwei, Vladimir, Nocturne และคูลดาวน์ Teleport ส่วนไอเทมบัฟ Blade of the Ruined King สายประชิด ลดราคาและ AP ของ Fated Ashes และปรับระบบค่าหัวให้ทีมตามกลับมาได้ยากขึ้น ข้อมูลเทียร์ บิลด์ เคาน์เตอร์ และไอคอนจาก WrTrueMeta (wrtruemeta.com) อัตราชนะ/เลือก/แบนจาก lolm.qq.com (เซิร์ฟเวอร์จีน Diamond+)",
+   "sourceLabel": "Official Wild Rift Patch 7.3h Notes (https://wildrift.leagueoflegends.com/th-th/news/game-updates/wild-rift-patch-notes-7-3h) + WrTrueMeta",
    "isActive": true,
    "changes": [
     {
-     "targetName": "Vayne",
+     "targetName": "Tryndamere",
      "changeType": "BUFF",
-     "detailEn": "Silver Bolts 6/7/8/9% → 5.5/7/8.5/10% max HP; Final Hour bonus AD 30/40/50 → 40/50/60.",
-     "detailTh": "Silver Bolts 6/7/8/9% → 5.5/7/8.5/10% ของเลือดสูงสุด, Final Hour AD โบนัส 30/40/50 → 40/50/60"
+     "detailEn": "Bloodlust cooldown 12s → 10.5s; Spinning Slash Fury per enemy hit 2 → 4.",
+     "detailTh": "Bloodlust คูลดาวน์ 12 → 10.5 วิ, Spinning Slash ได้ Fury ต่อศัตรูที่โดน 2 → 4"
     },
     {
-     "targetName": "Irelia",
+     "targetName": "Fizz",
      "changeType": "BUFF",
-     "detailEn": "Base AD 58 → 62; Bladesurge cooldown 9/8/7/6s → 8/7/6/5s, healing 9/11/13/15% → 11/13/15/17%.",
-     "detailTh": "AD พื้นฐาน 58 → 62, Bladesurge คูลดาวน์ 9/8/7/6 → 8/7/6/5 วิ, ฮีล 9/11/13/15% → 11/13/15/17%"
+     "detailEn": "Base Armor 30 → 34; Rending Wave CD 10/9.5/9/8.5s → 8/7/6/5s; Chum the Waters base damage 150/250/350~300/400/500 → 175/275/375~350/450/550.",
+     "detailTh": "เกราะพื้นฐาน 30 → 34, Rending Wave คูลดาวน์ 10/9.5/9/8.5 → 8/7/6/5 วิ, Chum the Waters ดาเมจพื้นฐาน 150-300/250-400/350-500 → 175-350/275-450/375-550"
     },
     {
-     "targetName": "Garen",
+     "targetName": "Viego",
      "changeType": "BUFF",
-     "detailEn": "Judgment per spin 13/17/21/25 + 25/30/35/40% AD → 10/13/16/19 + 30/36/42/48% AD; Armor Shred 10% → 15%.",
-     "detailTh": "Judgment ต่อรอบ 13/17/21/25 + 25/30/35/40% AD → 10/13/16/19 + 30/36/42/48% AD, ลดเกราะ 10% → 15%"
+     "detailEn": "Base Attack Damage 60 → 64.",
+     "detailTh": "AD พื้นฐาน 60 → 64"
     },
     {
-     "targetName": "Sylas",
+     "targetName": "Lulu",
      "changeType": "BUFF",
-     "detailEn": "Chain Lash explosion damage to minions 30% → 35%; Kingslayer healing ratio from bonus HP 5% → 6.5%.",
-     "detailTh": "Chain Lash ระเบิดใส่มินเนียน 30% → 35%, Kingslayer ฮีลตามเลือดโบนัส 5% → 6.5%"
+     "detailEn": "Glitterlance damage 50/85/120/155 + 30% AP → 60/105/150/195 + 50% AP; Whimsy projectile speed 12 → 16; Help, Pix! CD 10s → 10/9.5/9/8.5s.",
+     "detailTh": "Glitterlance ดาเมจ 50/85/120/155 + 30% AP → 60/105/150/195 + 50% AP, ความเร็ว Whimsy 12 → 16, Help, Pix! คูลดาวน์ 10 → 10/9.5/9/8.5 วิ"
     },
     {
-     "targetName": "Smolder",
-     "changeType": "NERF",
-     "detailEn": "Achooo! cooldown 12/11/10/9s → 13/12/11/10s; Flap, Flap, Flap cooldown 18/16/14/12s → 22/19/16/13s.",
-     "detailTh": "Achooo! คูลดาวน์ 12/11/10/9 → 13/12/11/10 วิ, Flap, Flap, Flap คูลดาวน์ 18/16/14/12 → 22/19/16/13 วิ"
-    },
-    {
-     "targetName": "Aurora",
+     "targetName": "Tristana",
      "changeType": "ADJUST",
-     "detailEn": "Twofold Hex: initial projectile narrower, return projectile wider.",
-     "detailTh": "Twofold Hex: ลูกแรกแคบลง ลูกดึงกลับกว้างขึ้น"
+     "detailEn": "Base Attack Range 5.45 → 5.75; Attack Damage per level 5 → 4.5.",
+     "detailTh": "ระยะโจมตีพื้นฐาน 5.45 → 5.75, AD ต่อเลเวล 5 → 4.5"
     },
     {
-     "targetName": "Immortal Shieldbow",
+     "targetName": "Yunara",
      "changeType": "BUFF",
-     "detailEn": "Lifeline shield 350-650 melee / 300-550 ranged → 380-700 melee / 320-550 ranged.",
-     "detailTh": "โล่ Lifeline 350-650 ประชิด / 300-550 ระยะไกล → 380-700 / 320-550"
+     "detailEn": "Vow of the First Lands bonus crit damage 8% → 10%; Cultivation of Spirit AS 25/35/45/55% → 30/40/50/60%.",
+     "detailTh": "Vow of the First Lands โบนัสคริ 8% → 10%, Cultivation of Spirit ความเร็วโจมตี 25/35/45/55% → 30/40/50/60%"
     },
     {
-     "targetName": "Berserker's & Gunmetal Greaves",
-     "changeType": "NERF",
-     "detailEn": "Berserker's AS 35% → 30%, on-hit heal 10 → 5; Gunmetal AS 50% → 45%, on-hit heal 12 → 5.",
-     "detailTh": "Berserker's AS 35% → 30% ฮีลต่อฮิต 10 → 5, Gunmetal AS 50% → 45% ฮีลต่อฮิต 12 → 5"
+     "targetName": "Nasus",
+     "changeType": "BUFF",
+     "detailEn": "Siphoning Strike stacks 5 → 6.",
+     "detailTh": "Siphoning Strike สแต็กต่อครั้ง 5 → 6"
     },
     {
-     "targetName": "Guinsoo's Rageblade / Ardent Censer / Harmonic Echo",
+     "targetName": "Hwei",
      "changeType": "NERF",
-     "detailEn": "Guinsoo's AS 30% → 25%; Ardent Censer AS granted 30% → 25%; Harmonic Echo AP 40 → 25.",
-     "detailTh": "Guinsoo AS 30% → 25%, Ardent Censer มอบ AS 30% → 25%, Harmonic Echo AP 40 → 25"
+     "detailEn": "Base Health 630 → 600; Base Mana Regen 12 → 10.",
+     "detailTh": "เลือดพื้นฐาน 630 → 600, รีเจนมานาพื้นฐาน 12 → 10"
     },
     {
-     "targetName": "Absolute Focus",
+     "targetName": "Vladimir",
      "changeType": "NERF",
-     "detailEn": "Threshold 65% → 70% HP; AD 2-20 → 2-18; AP 4-40 → 3.3-30.",
-     "detailTh": "เงื่อนไขเลือด 65% → 70%, AD 2-20 → 2-18, AP 4-40 → 3.3-30"
+     "detailEn": "Base Armor 37 → 34; Tides of Blood max HP damage ratio 3% → 2%.",
+     "detailTh": "เกราะพื้นฐาน 37 → 34, Tides of Blood สเกลเลือดสูงสุด 3% → 2%"
+    },
+    {
+     "targetName": "Nocturne",
+     "changeType": "NERF",
+     "detailEn": "Base AD 54 → 56, AD/lvl 5 → 4; Shroud of Darkness slow 20/25/30/35% → 20%; Paranoia bonus AD ratio 120% → 110%.",
+     "detailTh": "AD พื้นฐาน 54 → 56 แต่ AD/เลเวล 5 → 4, สโลว์ Shroud of Darkness 20-35% → 20% ทุกระดับ, Paranoia สเกลโบนัส AD 120% → 110%"
+    },
+    {
+     "targetName": "Rek'Sai",
+     "changeType": "BUFF",
+     "detailEn": "MS 3.45 → 3.5, AS/lvl 0.1 → 0.2; Passive heal 9~18% → 10~21%, Fury decay 5s → 10s; Q CD 4/3.5/3/2.5s → 3.5/3/2.5/2s, AS 35% → 40%, Prey Seeker 55/90/125/160+25% bAD → 55/95/135/175+30% bAD; R 150/250/350+100% bAD+15/17.5/20% → 175/275/375+110% bAD+15/20/25%.",
+     "detailTh": "ความเร็วเคลื่อนที่ 3.45 → 3.5, AS/เลเวล 0.1 → 0.2, ฮีล Passive 9~18% → 10~21%, Fury ค้างนอกไฟต์ 5 → 10 วิ, Q คูลดาวน์ลดและ AS 35% → 40%, Prey Seeker และอัลติ Void Rush แรงขึ้น"
+    },
+    {
+     "targetName": "Blade of the Ruined King",
+     "changeType": "BUFF",
+     "detailEn": "Ruined Strikes melee damage 8% → 9%.",
+     "detailTh": "Ruined Strikes ดาเมจสายประชิด 8% → 9%"
+    },
+    {
+     "targetName": "Fated Ashes",
+     "changeType": "ADJUST",
+     "detailEn": "Price 900 → 800; Ability Power 40 → 30.",
+     "detailTh": "ราคา 900 → 800, AP 40 → 30"
+    },
+    {
+     "targetName": "Teleport",
+     "changeType": "NERF",
+     "detailEn": "Cooldown 150s → 180s.",
+     "detailTh": "คูลดาวน์ 150 → 180 วิ"
+    },
+    {
+     "targetName": "Bounty System",
+     "changeType": "ADJUST",
+     "detailEn": "Gold per 1 bounty gold: farm 25 → 30, kills/assists 3.5 → 4; raised bounty tier thresholds.",
+     "detailTh": "ปรับเกณฑ์ค่าหัวให้เก็บยากขึ้น (ทองฟาร์ม 25 → 30, คิล/แอสซิสต์ 3.5 → 4 ต่อค่าหัว 1 ทอง) และเพิ่มเพดานทุกระดับ"
     }
    ]
   },

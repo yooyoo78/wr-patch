@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "packVersion": 13,
+  "packVersion": 14,
   "dataVersion": "2026.12.11",
   "minAppVersion": 21,
   "source": "Core: Drakewise (official Riot patch notes and champion pages). Extras: WrTrueMeta (community data). Pack icons: Riot Wild Rift champion pages. Riot official fields override community data.",
@@ -19,9 +19,9 @@
     "items": { "path": "items.json", "sha256": "7377a14000facb6def9a57585296c66af425c71b32834a87bd064d298262fd25" },
     "meta": { "path": "meta.json", "sha256": "96a26c6e6460e4d6c3d7b0f4f97abb920612346ff831589adb7e2652e7ee913e" },
     "movers": { "path": "movers.json", "sha256": "70614d0e81bf06d8f08ab23da56ea79f4807824bdb88722ace3d21ee43867775" },
-    "patches": { "path": "patches.json", "sha256": "45c3876e243f490f6bdefb957bda82e8524bab7bf8a3b348b508b46803740671" },
+    "patches": { "path": "patches.json", "sha256": "a7551f3cd5328777092ad10482738c861b5eae7e48cecbc7249c12da199f5732" },
     "runes": { "path": "runes.json", "sha256": "61901d6430c31417112d82e2a4fcee48274273d20a28728a97d6888181e300c3" },
     "spells": { "path": "spells.json", "sha256": "5ebd54b8c3271a4f65171647943382451556bb0ab75251d32960ee35887b84c0" }
   },
-  "signature": "MEQCIDW+0aaaL3/fmYyedIrkaVKOAqfd2tEIW837rKZKTnJvAiBvJMB+OuaSQWTuiQ1SErebgVel2atNgOf9v20YASQUFg=="
+  "signature": "MEYCIQCmqsglEQJa/Zn6FXwHxKhMQxlPItvVwGgL0W/SAgL3sAIhAP2r92hXRDo5QUKh+wBFH7TD6oomqazZIUCINwrzVvhR"
 }
