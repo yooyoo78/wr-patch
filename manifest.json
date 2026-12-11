@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "packVersion": 12,
+  "packVersion": 13,
   "dataVersion": "2026.12.11",
   "minAppVersion": 21,
   "source": "Core: Drakewise (official Riot patch notes and champion pages). Extras: WrTrueMeta (community data). Pack icons: Riot Wild Rift champion pages. Riot official fields override community data.",
@@ -23,5 +23,5 @@
     "runes": { "path": "runes.json", "sha256": "61901d6430c31417112d82e2a4fcee48274273d20a28728a97d6888181e300c3" },
     "spells": { "path": "spells.json", "sha256": "5ebd54b8c3271a4f65171647943382451556bb0ab75251d32960ee35887b84c0" }
   },
-  "signature": "MEYCIQCbYeE4CjkbHzUNRcskDaw2uNVs6NrCuozmjSaNP9OrGgIhANHNr2AfGAx1lPhQuBWldJtA19/YjLUbREQfF8it40oz"
+  "signature": "MEQCIDW+0aaaL3/fmYyedIrkaVKOAqfd2tEIW837rKZKTnJvAiBvJMB+OuaSQWTuiQ1SErebgVel2atNgOf9v20YASQUFg=="
 }
