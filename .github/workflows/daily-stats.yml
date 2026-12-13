@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 7 * * *" # 14:00 Asia/Bangkok (after stats source refreshes at 06:00 UTC)
   workflow_dispatch:
+    inputs:
+      force_patch:
+        description: "Force specific patch version (e.g. 7.3h)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -71,6 +76,16 @@ jobs:
         run: |
           set -euo pipefail
           git worktree add "$RUNNER_TEMP/baseline" HEAD
+
+      - name: Sync Riot patch notes
+        env:
+          FORCE_PATCH: ${{ github.event.inputs.force_patch || '' }}
+        run: |
+          set -euo pipefail
+          python3 tools/sync_riot_patch.py \
+            --drakewise-data _src/Drakewise/app/src/main/assets/data \
+            --root-patches patches.json \
+            --force-patch "${FORCE_PATCH:-}"
 
       - name: Compute next pack versions and Bangkok date
         run: |
@@ -165,6 +180,99 @@ jobs:
             commit -m "Daily stats: Drakewise pack #$DW, WR-AI pack #$WR ($DATE)"
           git pull --rebase origin main
           git push origin HEAD:main
+
+      - name: Create GitHub Release and upload assets
+        if: steps.check_changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DATE: ${{ env.DATE }}
+          DW: ${{ env.DW }}
+          WR: ${{ env.WR }}
+        run: |
+          set -euo pipefail
+          TAG="v${DATE}-dw${DW}-wr${WR}"
+          PATCH=$(python3 -c 'import json; print(json.load(open("wrai/manifest.json")).get("patchVersion", "unknown"))')
+          export PATCH
+          cp wrai/manifest.json "$RUNNER_TEMP/wrai_manifest.json"
+
+          python3 -c "
+          import zipfile, glob, os
+          with zipfile.ZipFile('$RUNNER_TEMP/drakewise-pack-v${DW}.zip', 'w', zipfile.ZIP_DEFLATED) as z:
+              z.write('manifest.json')
+              for j in glob.glob('*.json'):
+                  if j != 'manifest.json':
+                      z.write(j)
+              for root, _, files in os.walk('icons'):
+                  for f in files:
+                      p = os.path.join(root, f)
+                      z.write(p)
+          "
+
+          TITLE="Wild Rift Data Pack ${DATE} (Patch ${PATCH}) - Drakewise #${DW}, WR-AI #${WR}"
+
+          BODY=$(python3 - <<PYEOF
+          import os, textwrap
+
+          date = os.environ.get("DATE", "")
+          dw = os.environ.get("DW", "")
+          wr = os.environ.get("WR", "")
+          patch = os.environ.get("PATCH", "")
+          tag = os.environ.get("TAG", "")
+
+          print(textwrap.dedent(f"""\
+              ## Wild Rift Over-the-Air Data Packs ({date})
+
+              ### 📦 ข้อมูลเวอร์ชันแพ็ก (Data Pack Info)
+              - **Wild Rift Patch:** \`{patch}\`
+              - **Drakewise Data Pack:** \`#{dw}\` (Data Version: \`{date}\`)
+              - **WR-AI Studio Data Pack:** \`#{wr}\` (Patch: \`{patch}\`)
+              - **ลายเซ็นดิจิทัล:** ECDSA P-256 / SHA-256 (ตรวจสอบความปลอดภัยและอัตราสถิติเรียบร้อย)
+
+              ### 📂 ไฟล์ใน Release (Release Assets)
+              - \`manifest.json\`: Manifest หลักสำหรับ Drakewise (OTA schema 2)
+              - \`patch_pack.json\`: แพ็กข้อมูลรวมสำหรับ WR-AI Studio
+              - \`wrai_manifest.json\`: Manifest สำหรับ WR-AI Studio
+              - \`drakewise-pack-v{dw}.zip\`: อาร์ไคฟ์รวมไฟล์ข้อมูลและไอคอนทั้งหมดของ Drakewise
+
+              ---
+              *สร้าง เซ็น และเผยแพร่อัตโนมัติโดย GitHub Actions (wr-patch workflow)*
+          """))
+          PYEOF
+          )
+
+          gh release create "$TAG" \
+            manifest.json \
+            wrai/patch_pack.json \
+            "$RUNNER_TEMP/wrai_manifest.json" \
+            "$RUNNER_TEMP/drakewise-pack-v${DW}.zip" \
+            --title "$TITLE" \
+            --notes "$BODY"
+
+          echo "Release created successfully: $TAG"
+
+      - name: Auto-close resolved patch watch issue
+        if: steps.check_changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          PATCH=$(python3 -c 'import json; print(json.load(open("wrai/manifest.json")).get("patchVersion", ""))')
+          if [ -n "$PATCH" ]; then
+            ISSUE_TITLE="New Wild Rift patch $PATCH detected"
+            ISSUE_NUM=$(gh issue list --state open --limit 50 --json number,title | python3 -c '
+          import json, sys
+          issues = json.load(sys.stdin)
+          target = sys.argv[1]
+          match = next((str(i["number"]) for i in issues if i["title"] == target), "")
+          print(match)
+          ' "$ISSUE_TITLE")
+            if [ -n "$ISSUE_NUM" ]; then
+              TAG="v${DATE}-dw${DW}-wr${WR}"
+              gh issue comment "$ISSUE_NUM" --body "✅ Patch **$PATCH** has been built, signed, and published automatically in Release [\`$TAG\`](${{ github.server_url }}/${{ github.repository }}/releases/tag/$TAG). Closing issue."
+              gh issue close "$ISSUE_NUM"
+              echo "Closed issue #$ISSUE_NUM for patch $PATCH"
+            fi
+          fi
 
       - name: Cleanup signing key and baseline worktree
         if: always()
