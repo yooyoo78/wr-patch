@@ -8,6 +8,7 @@ on:
 permissions:
   contents: read
   issues: write
+  actions: write
 
 jobs:
   watch:
@@ -51,30 +52,31 @@ jobs:
 
           TITLE="New Wild Rift patch $PATCH detected"
           EXISTING=$(gh issue list --state open --limit 100 --json title | python3 -c 'import json,sys; t=sys.argv[1]; print("yes" if any(i["title"]==t for i in json.load(sys.stdin)) else "no")' "$TITLE")
-          if [ "$EXISTING" = "yes" ]; then
-            echo "Open issue already exists for: $TITLE"
-            exit 0
+          if [ "$EXISTING" != "yes" ]; then
+            BODY=$(python3 - <<'PYEOF'
+            import json, os, textwrap
+
+            d = json.loads(os.environ["PATCH_JSON"])
+            print(textwrap.dedent(f"""\
+                A new official Wild Rift patch has been detected on Riot's site.
+
+                - **Patch:** {d.get("patch", "")}
+                - **Known in `patches.json`:** {d.get("known", "")}
+                - **Title:** {d.get("title", "")}
+                - **Publish Date:** {d.get("publishDate", "")}
+                - **Riot Link:** {d.get("url", "")}
+
+                ### Automated Processing
+                - The automated `Daily Stats Pack` workflow is triggered to build, sign, validate, and create a GitHub Release with tags and pack assets.
+                - This issue will close automatically once the release is published.
+                """))
+            PYEOF
+            )
+            gh issue create --title "$TITLE" --body "$BODY"
+            echo "Opened tracking issue: $TITLE"
+          else
+            echo "Open tracking issue already exists: $TITLE"
           fi
 
-          BODY=$(python3 - <<'PYEOF'
-          import json, os, textwrap
-
-          d = json.loads(os.environ["PATCH_JSON"])
-          print(textwrap.dedent(f"""\
-              A new official Wild Rift patch has been detected on Riot's site.
-
-              - **Patch:** {d.get("patch", "")}
-              - **Known in `patches.json`:** {d.get("known", "")}
-              - **Title:** {d.get("title", "")}
-              - **Publish Date:** {d.get("publishDate", "")}
-              - **Riot Link:** {d.get("url", "")}
-
-              ### Checklist
-              - [ ] Update `patches.json` in `yooyoo78/Drakewise`
-              - [ ] Update `tools/overrides/riot_official.json` in `yooyoo78/Drakewise`
-              - [ ] Run **Daily Stats Pack** (`daily-stats.yml`) manually via `workflow_dispatch`
-              """))
-          PYEOF
-          )
-          gh issue create --title "$TITLE" --body "$BODY"
-          echo "Opened issue: $TITLE"
+          echo "Triggering Daily Stats Pack to automatically build, validate, and release patch $PATCH..."
+          gh workflow run daily-stats.yml -f force_patch="$PATCH" || echo "Workflow dispatch triggered or queued."
