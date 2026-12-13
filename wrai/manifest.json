@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "patchVersion": "7.3h",
-  "packVersion": 20,
+  "packVersion": 21,
   "releaseDate": "2026-12-13",
   "notesEn": "Wild Rift 7.3h: official patch changes, WrTrueMeta tiers/builds/counters/portraits, 17 new items, CN win/pick/ban rates, official Riot portraits/ability icons for 5 champions. Data credit: WrTrueMeta (wrtruemeta.com).",
   "notesTh": "Wild Rift 7.3h: การเปลี่ยนแปลงแพตช์ทางการ เทียร์/บิลด์/เคาน์เตอร์/ไอคอนจาก WrTrueMeta เพิ่มไอเทมใหม่ 17 ชิ้น และอัตราชนะ/เลือก/แบนเซิร์ฟจีน ไอคอนทางการจาก Riot 5 แชมเปียน เครดิตข้อมูล: WrTrueMeta (wrtruemeta.com)",
   "packFileName": "patch_pack.json",
-  "packSha256": "3158f0a632da021b0e354b81edf6fb4a149c3272069d735d33bb0da85f60582d",
-  "packSignatureBase64": "MEQCIA6ZRCEUd+/VhtlbROJCUSthAabCoATk6fxom3OEwGs0AiB6wtkx9o+5lZ+YETmoGoION5IkIcbgaaDY3lXJbHeX3A=="
+  "packSha256": "015f2cc63ef02d74721afbc13cc214c1157c658b59b6fb169b9d87cfdaacd249",
+  "packSignatureBase64": "MEQCIDDLtS4dcaJpFFJvVz6n9Hplsq3mx/bbTXQa37ATFn2aAiAVv2iCHGWZuvjM9vLJVm7o/4wPTi8hvbWQb/HlBVr7Gg=="
 }
